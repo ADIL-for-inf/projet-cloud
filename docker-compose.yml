@@ -1,0 +1,68 @@
+# Plateforme d'analyse de données : MySQL + Spark (job à la demande) + Grafana
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: projet-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    ports:
+      - "3307:3306"        # 3307 côté PC pour éviter un conflit avec un MySQL existant
+    volumes:
+      - mysql_data:/var/lib/mysql   # les données survivent à l'arrêt des conteneurs
+    networks: [backend]
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-p${MYSQL_ROOT_PASSWORD}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  spark:
+    image: apache/spark:3.5.3-python3
+    container_name: projet-spark
+    profiles: ["job"]                 # ne démarre que sur demande (voir README)
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      CSV_PATH: ${CSV_PATH:-/data/ventes_echantillon_1000.csv}
+    volumes:
+      - ./data:/data:ro
+      - ./spark:/opt/jobs:ro
+    networks: [backend]
+    working_dir: /tmp
+    command: >
+      /opt/spark/bin/spark-submit
+      --conf spark.jars.ivy=/tmp/.ivy
+      --packages com.mysql:mysql-connector-j:8.3.0
+      /opt/jobs/analyse_ventes.py
+
+  grafana:
+    image: grafana/grafana:11.3.0
+    container_name: projet-grafana
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+    networks: [backend]
+
+networks:
+  backend:
+
+volumes:
+  mysql_data:
+  grafana_data:

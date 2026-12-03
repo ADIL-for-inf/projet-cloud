@@ -1,0 +1,1001 @@
+﻿order_id,order_date,customer_id,city,region,category,product,quantity,unit_price_mad,discount_pct,payment_method,delivery_days,rating,status
+CMD0000741,2024-01-01,C16437,Oujda,Oriental,Électronique,Smartphone,1,3249.97,5,Carte bancaire,2.0,3.0,Livrée
+CMD0000744,2024-01-01,C19493,Témara,Rabat-Salé-Kénitra,Électronique,Écouteurs,4,284.37,0,Carte bancaire,2.0,4.0,Livrée
+CMD0001158,2024-01-01,C16836,Fès,Fès-Meknès,Sport,Haltères,1,245.37,10,Paiement à la livraison,7.0,4.0,Retournée
+CMD0001221,2024-01-01,C32623,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,Baskets,1,562.73,0,Carte bancaire,5.0,4.0,Livrée
+CMD0001837,2024-01-01,C06619,Rabat,Rabat-Salé-Kénitra,Maison,Aspirateur,1,1252.58,0,Carte bancaire,2.0,5.0,Livrée
+CMD0002880,2024-01-01,C16165,Casablanca,Casablanca-Settat,Électronique,Smartwatch,1,864.09,0,Virement,,,Annulée
+CMD0003151,2024-01-01,C16849,Salé,Rabat-Salé-Kénitra,Informatique,Ordinateur portable,1,9293.32,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0003453,2024-01-01,C19373,Rabat,Rabat-Salé-Kénitra,Mode,T-shirt,1,179.26,0,Paiement à la livraison,3.0,3.0,Livrée
+CMD0003503,2024-01-01,C37552,Tanger,Tanger-Tétouan-Al Hoceïma,Alimentation,Dattes,1,60.59,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0003877,2024-01-01,C26239,Oujda,Oriental,Mode,Jean,2,302.55,10,Paiement à la livraison,2.0,4.0,Livrée
+CMD0004553,2024-01-01,C20397,Marrakech,Marrakech-Safi,Maison,Aspirateur,1,1393.86,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0004642,2024-01-01,C02917,Casablanca,Casablanca-Settat,Maison,Service de vaisselle,2,441.21,10,Paiement à la livraison,4.0,3.0,Livrée
+CMD0005482,2024-01-01,C16138,Casablanca,Casablanca-Settat,Maison,Cafetière,2,436.23,0,Carte bancaire,2.0,5.0,Livrée
+CMD0005540,2024-01-01,C02452,Casablanca,Casablanca-Settat,Alimentation,Miel,1,163.95,0,Carte bancaire,2.0,4.0,Retournée
+CMD0006120,2024-01-01,C19443,Tétouan,Tanger-Tétouan-Al Hoceïma,Maison,Lampe,1,177.76,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0007009,2024-01-01,C36969,Tanger,Tanger-Tétouan-Al Hoceïma,Fournitures,Stylos,1,23.48,0,Carte bancaire,3.0,4.0,Livrée
+CMD0007031,2024-01-01,C12363,Casablanca,Casablanca-Settat,Mode,Baskets,1,540.25,10,Paiement à la livraison,4.0,4.0,Livrée
+CMD0008035,2024-01-01,C38462,Tanger,Tanger-Tétouan-Al Hoceïma,Fournitures,Cahiers,1,26.2,0,Carte bancaire,8.0,3.0,Livrée
+CMD0008584,2024-01-01,C15335,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Haltères,1,232.92,15,Carte bancaire,2.0,5.0,Livrée
+CMD0009715,2024-01-01,C29482,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,1,130.38,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0009867,2024-01-01,C36444,Rabat,Rabat-Salé-Kénitra,Alimentation,Thé,1,47.75,0,Carte bancaire,5.0,3.0,Livrée
+CMD0010051,2024-01-01,C35895,Meknès,Fès-Meknès,Maison,Aspirateur,1,1000.6,5,Paiement à la livraison,4.0,3.0,Livrée
+CMD0010195,2024-01-01,C02544,Kénitra,Rabat-Salé-Kénitra,Beauté,Shampoing,1,76.43,5,Carte bancaire,5.0,4.0,Livrée
+CMD0010218,2024-01-01,C23257,Meknès,Fès-Meknès,Informatique,Souris,2,157.51,0,Virement,3.0,4.0,Livrée
+CMD0010920,2024-01-01,C19959,Casablanca,Casablanca-Settat,Maison,Cafetière,2,504.38,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0011777,2024-01-01,C31073,Tétouan,Tanger-Tétouan-Al Hoceïma,Mode,Baskets,1,531.8,0,Carte bancaire,2.0,5.0,Livrée
+CMD0012491,2024-01-01,C27359,Casablanca,Casablanca-Settat,Électronique,Smartwatch,2,900.92,10,Carte bancaire,2.0,5.0,Livrée
+CMD0013202,2024-01-01,C27914,Rabat,Rabat-Salé-Kénitra,Électronique,Écouteurs,1,373.42,10,Carte bancaire,1.0,4.0,Livrée
+CMD0013992,2024-01-01,C27140,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Smartphone,3,2817.33,0,Paiement à la livraison,5.0,3.0,Livrée
+CMD0014412,2024-01-01,C09928,Agadir,Souss-Massa,Alimentation,Huile d'olive,1,113.3,0,Carte bancaire,2.0,4.0,Livrée
+CMD0015219,2024-01-01,C15650,Kénitra,Rabat-Salé-Kénitra,Informatique,Disque externe,1,735.31,20,Paiement à la livraison,4.0,4.0,Livrée
+CMD0015710,2024-01-01,C29385,Casablanca,Casablanca-Settat,Informatique,Ordinateur portable,1,6717.06,0,Paiement à la livraison,2.0,3.0,Livrée
+CMD0015906,2024-01-01,C33894,Béni Mellal,Béni Mellal-Khénifra,Maison,Lampe,3,179.38,0,Paiement à la livraison,6.0,5.0,Livrée
+CMD0015921,2024-01-01,C01692,Salé,Rabat-Salé-Kénitra,Sport,Ballon,2,116.59,0,Virement,4.0,3.0,Livrée
+CMD0016210,2024-01-01,C13082,Rabat,Rabat-Salé-Kénitra,Alimentation,Dattes,2,63.05,0,Portefeuille mobile,2.0,5.0,Livrée
+CMD0016214,2024-01-01,C31825,Casablanca,Casablanca-Settat,Maison,Lampe,1,182.85,10,Paiement à la livraison,,,Annulée
+CMD0016919,2024-01-01,C27100,Oujda,Oriental,Mode,Djellaba,1,746.01,0,Carte bancaire,6.0,3.0,Livrée
+CMD0017345,2024-01-01,C27991,Salé,Rabat-Salé-Kénitra,Informatique,Souris,2,172.3,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0017350,2024-01-01,C03300,Salé,Rabat-Salé-Kénitra,Alimentation,Huile d'olive,1,114.99,0,Paiement à la livraison,2.0,5.0,Retournée
+CMD0018036,2024-01-01,C10376,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Lampe,1,217.53,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0018984,2024-01-01,C33560,Tétouan,Tanger-Tétouan-Al Hoceïma,Fournitures,Cahiers,1,29.31,0,Carte bancaire,,,Annulée
+CMD0019055,2024-01-01,C34444,Kénitra,Rabat-Salé-Kénitra,Maison,Cafetière,1,469.43,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0019328,2024-01-01,C20646,Tétouan,Tanger-Tétouan-Al Hoceïma,Beauté,Parfum,2,557.48,0,Carte bancaire,5.0,5.0,Livrée
+CMD0019625,2024-01-01,C27998,Marrakech,Marrakech-Safi,Beauté,Parfum,2,561.96,5,Virement,3.0,3.0,Livrée
+CMD0020603,2024-01-01,C12000,Rabat,Rabat-Salé-Kénitra,Beauté,Crème,1,149.75,0,Paiement à la livraison,5.0,5.0,Retournée
+CMD0021202,2024-01-01,C38544,Laâyoune,Laâyoune-Sakia El Hamra,Mode,T-shirt,1,170.05,0,Carte bancaire,8.0,3.0,Livrée
+CMD0021743,2024-01-01,C30886,Kénitra,Rabat-Salé-Kénitra,Beauté,Crème,1,151.82,20,Carte bancaire,2.0,4.0,Livrée
+CMD0021777,2024-01-01,C29987,Agadir,Souss-Massa,Maison,Aspirateur,2,1478.69,10,Paiement à la livraison,2.0,4.0,Livrée
+CMD0022157,2024-01-01,C02309,Rabat,Rabat-Salé-Kénitra,Beauté,Crème,1,131.87,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0022195,2024-01-01,C30050,Oujda,Oriental,Alimentation,Huile d'olive,1,99.98,15,Carte bancaire,,,Annulée
+CMD0022738,2024-01-01,C31578,Fès,Fès-Meknès,Maison,Lampe,2,188.78,0,Paiement à la livraison,7.0,4.0,Livrée
+CMD0022941,2024-01-01,C29357,Casablanca,Casablanca-Settat,Électronique,Écouteurs,2,401.01,5,Paiement à la livraison,5.0,3.0,Livrée
+CMD0023169,2024-01-01,C28253,Meknès,Fès-Meknès,Maison,Aspirateur,1,1354.99,5,Paiement à la livraison,8.0,3.0,Livrée
+CMD0023516,2024-01-01,C12086,Fès,Fès-Meknès,Informatique,Souris,1,167.62,10,Carte bancaire,2.0,4.0,Livrée
+CMD0023538,2024-01-01,C16701,Fès,Fès-Meknès,Électronique,Smartphone,1,2231.72,10,Paiement à la livraison,5.0,3.0,Livrée
+CMD0023585,2024-01-01,C24276,Salé,Rabat-Salé-Kénitra,Mode,T-shirt,1,157.57,10,Carte bancaire,1.0,4.0,Livrée
+CMD0023794,2024-01-01,C29727,Marrakech,Marrakech-Safi,Informatique,Disque externe,3,724.1,0,Portefeuille mobile,1.0,5.0,Livrée
+CMD0023840,2024-01-01,C20628,Marrakech,Marrakech-Safi,Sport,Ballon,1,111.56,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0023851,2024-01-01,C02393,Casablanca,Casablanca-Settat,Fournitures,Calculatrice,2,110.79,15,Paiement à la livraison,2.0,4.0,Livrée
+CMD0025465,2024-01-01,C36523,Témara,Rabat-Salé-Kénitra,Maison,Lampe,3,207.08,20,Carte bancaire,2.0,3.0,Livrée
+CMD0025495,2024-01-01,C09436,Tétouan,Tanger-Tétouan-Al Hoceïma,Sport,Vélo,3,2823.5,0,Carte bancaire,3.0,4.0,Livrée
+CMD0026718,2024-01-01,C05028,Agadir,Souss-Massa,Mode,T-shirt,1,178.82,0,Carte bancaire,5.0,3.0,Livrée
+CMD0026743,2024-01-01,C23016,,Fès-Meknès,Informatique,Clavier,1,365.48,0,Virement,9.0,2.0,Livrée
+CMD0026928,2024-01-01,C37588,,Tanger-Tétouan-Al Hoceïma,Alimentation,Miel,1,145.74,0,Carte bancaire,2.0,5.0,Livrée
+CMD0026969,2024-01-01,C17760,Fès,Fès-Meknès,Sport,Tapis de yoga,2,160.08,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0027772,2024-01-01,C16515,Meknès,Fès-Meknès,Maison,Lampe,1,166.04,5,Paiement à la livraison,5.0,3.0,Livrée
+CMD0028357,2024-01-01,C35122,Rabat,Rabat-Salé-Kénitra,Beauté,Parfum,3,752.62,0,Paiement à la livraison,1.0,3.0,Retournée
+CMD0029109,2024-01-01,C12226,Fès,Fès-Meknès,Mode,Baskets,1,569.02,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0029608,2024-01-01,C33160,Témara,Rabat-Salé-Kénitra,Mode,Djellaba,2,745.08,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0029932,2024-01-01,C35811,Fès,Fès-Meknès,Mode,Djellaba,1,694.51,0,Virement,1.0,4.0,Livrée
+CMD0030066,2024-01-01,C21773,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Cafetière,6,463.52,0,Carte bancaire,4.0,3.0,Livrée
+CMD0030071,2024-01-01,C20202,Fès,Fès-Meknès,Mode,T-shirt,1,146.46,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0031581,2024-01-01,C06174,Rabat,Rabat-Salé-Kénitra,Électronique,Chargeur,2,110.43,30,Paiement à la livraison,,,Annulée
+CMD0031716,2024-01-01,C27887,,Tanger-Tétouan-Al Hoceïma,Beauté,Crème,1,177.69,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0032589,2024-01-01,C00812,Casablanca,Casablanca-Settat,Mode,Jean,1,330.36,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0032979,2024-01-01,C16593,Marrakech,Marrakech-Safi,Mode,Djellaba,2,984.02,0,Portefeuille mobile,7.0,2.0,Livrée
+CMD0033059,2024-01-01,C14408,Marrakech,Marrakech-Safi,Informatique,Ordinateur portable,1,7151.95,5,Carte bancaire,2.0,4.0,Livrée
+CMD0033637,2024-01-01,C25989,Casablanca,Casablanca-Settat,Maison,Cafetière,1,422.1,5,Paiement à la livraison,4.0,3.0,Livrée
+CMD0033788,2024-01-01,C07572,Rabat,Rabat-Salé-Kénitra,Informatique,Clavier,1,324.5,0,Carte bancaire,1.0,5.0,Livrée
+CMD0035147,2024-01-01,C04902,Agadir,Souss-Massa,Électronique,Écouteurs,1,299.04,20,Carte bancaire,4.0,3.0,Livrée
+CMD0035415,2024-01-01,C29507,Tétouan,Tanger-Tétouan-Al Hoceïma,Électronique,Écouteurs,1,301.7,5,Carte bancaire,3.0,3.0,Livrée
+CMD0035704,2024-01-01,C22933,Béni Mellal,Béni Mellal-Khénifra,Mode,Djellaba,1,694.7,20,Paiement à la livraison,3.0,4.0,Livrée
+CMD0036406,2024-01-01,C03046,Témara,Rabat-Salé-Kénitra,Mode,Jean,1,305.06,0,Carte bancaire,1.0,4.0,Livrée
+CMD0037057,2024-01-01,C33818,Témara,Rabat-Salé-Kénitra,Électronique,Écouteurs,1,346.47,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0037142,2024-01-01,C12614,Tétouan,Tanger-Tétouan-Al Hoceïma,Mode,Jean,2,376.33,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0037661,2024-01-01,C06394,Salé,Rabat-Salé-Kénitra,Sport,Haltères,1,251.62,20,Carte bancaire,2.0,4.0,Livrée
+CMD0037666,2024-01-01,C37248,Tétouan,Tanger-Tétouan-Al Hoceïma,Beauté,Shampoing,1,72.47,20,Carte bancaire,2.0,5.0,Livrée
+CMD0039440,2024-01-01,C06926,Témara,Rabat-Salé-Kénitra,Beauté,Parfum,1,587.79,10,Carte bancaire,1.0,4.0,Livrée
+CMD0040446,2024-01-01,C06416,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Aspirateur,2,1357.78,15,Carte bancaire,8.0,3.0,Livrée
+CMD0040563,2024-01-01,C30376,Rabat,Rabat-Salé-Kénitra,Beauté,Huile d'argan,1,168.49,15,Paiement à la livraison,2.0,4.0,Livrée
+CMD0040824,2024-01-01,C18045,Oujda,Oriental,Alimentation,Thé,1,45.61,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0043248,2024-01-01,C15463,Kénitra,Rabat-Salé-Kénitra,Informatique,Clavier,2,255.8,0,Carte bancaire,2.0,3.0,Livrée
+CMD0043523,2024-01-01,C02165,Agadir,Souss-Massa,Beauté,Huile d'argan,1,171.87,5,Paiement à la livraison,2.0,5.0,Livrée
+CMD0043924,2024-01-01,C21106,Agadir,Souss-Massa,Beauté,Shampoing,2,62.16,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0044278,2024-01-01,C32953,,Rabat-Salé-Kénitra,Sport,Vélo,1,2137.79,5,Carte bancaire,2.0,5.0,Livrée
+CMD0045425,2024-01-01,C06635,Fès,Fès-Meknès,Maison,Cafetière,2,428.91,0,Carte bancaire,4.0,2.0,Livrée
+CMD0046821,2024-01-01,C30419,Rabat,Rabat-Salé-Kénitra,Électronique,Smartwatch,1,753.12,0,Carte bancaire,3.0,5.0,Livrée
+CMD0047207,2024-01-01,C10576,Marrakech,Marrakech-Safi,Alimentation,Thé,1,43.06,5,Carte bancaire,4.0,4.0,Livrée
+CMD0047428,2024-01-01,C29851,Rabat,Rabat-Salé-Kénitra,Alimentation,Dattes,1,69.32,10,Carte bancaire,2.0,5.0,Livrée
+CMD0047753,2024-01-01,C17075,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,T-shirt,1,137.78,20,Virement,2.0,4.0,Livrée
+CMD0047878,2024-01-01,C25321,Salé,Rabat-Salé-Kénitra,Alimentation,Thé,1,55.81,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0048379,2024-01-01,C19322,Marrakech,Marrakech-Safi,Informatique,Souris,1,129.01,30,Paiement à la livraison,8.0,2.0,Livrée
+CMD0048656,2024-01-01,C23732,Tétouan,Tanger-Tétouan-Al Hoceïma,Alimentation,Thé,1,47.8,20,Carte bancaire,,,Annulée
+CMD0048772,2024-01-01,C10650,Agadir,Souss-Massa,Mode,Baskets,1,592.11,10,Carte bancaire,6.0,4.0,Livrée
+CMD0048791,2024-01-01,C25396,Rabat,Rabat-Salé-Kénitra,Maison,Service de vaisselle,1,362.95,0,Carte bancaire,1.0,5.0,Livrée
+CMD0048902,2024-01-01,C21011,Meknès,Fès-Meknès,Informatique,Ordinateur portable,4,9233.96,0,Carte bancaire,2.0,4.0,Livrée
+CMD0049041,2024-01-01,C08822,Casablanca,Casablanca-Settat,Alimentation,Miel,1,143.46,10,Paiement à la livraison,2.0,4.0,Livrée
+CMD0049170,2024-01-01,C28091,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,Djellaba,1,848.12,20,Paiement à la livraison,3.0,4.0,Livrée
+CMD0049964,2024-01-01,C10803,Fès,Fès-Meknès,Alimentation,Huile d'olive,2,96.03,0,Paiement à la livraison,5.0,5.0,Livrée
+CMD0050520,2024-01-01,C11938,Salé,Rabat-Salé-Kénitra,Beauté,Crème,1,158.31,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0050568,2024-01-01,C33308,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Smartwatch,1,859.01,30,Paiement à la livraison,1.0,5.0,Livrée
+CMD0050646,2024-01-01,C10517,Tétouan,Tanger-Tétouan-Al Hoceïma,Informatique,Souris,1,137.1,0,Paiement à la livraison,3.0,4.0,Retournée
+CMD0052128,2024-01-01,C37688,Casablanca,Casablanca-Settat,Mode,Jean,1,285.45,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0052975,2024-01-01,C38342,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,Baskets,1,600.96,10,Carte bancaire,6.0,4.0,Livrée
+CMD0053314,2024-01-01,C10792,Rabat,Rabat-Salé-Kénitra,Électronique,Smartwatch,1,994.6,0,Paiement à la livraison,3.0,3.0,Livrée
+CMD0053387,2024-01-01,C18227,Casablanca,Casablanca-Settat,Fournitures,Stylos,1,26.42,0,Carte bancaire,2.0,3.0,Livrée
+CMD0053713,2024-01-01,C37715,Casablanca,Casablanca-Settat,Beauté,Crème,1,157.7,0,Portefeuille mobile,3.0,4.0,Livrée
+CMD0053776,2024-01-01,C13187,Oujda,Oriental,Mode,Djellaba,2,631.76,0,Carte bancaire,7.0,3.0,Livrée
+CMD0053792,2024-01-01,C06022,Agadir,Souss-Massa,Mode,Baskets,1,552.29,0,Virement,4.0,5.0,Livrée
+CMD0054128,2024-01-01,C18915,Casablanca,Casablanca-Settat,Informatique,Clavier,1,310.59,0,Carte bancaire,4.0,4.0,Livrée
+CMD0054261,2024-01-01,C02988,Fès,Fès-Meknès,Alimentation,Thé,1,44.73,5,Paiement à la livraison,7.0,4.0,Livrée
+CMD0054741,2024-01-01,C13640,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Tapis de yoga,3,162.49,0,Carte bancaire,5.0,4.0,Livrée
+CMD0054765,2024-01-01,C27479,Kénitra,Rabat-Salé-Kénitra,Maison,Aspirateur,2,828.07,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0055140,2024-01-01,C37098,Casablanca,Casablanca-Settat,Informatique,Ordinateur portable,1,6897.7,5,Carte bancaire,5.0,5.0,Livrée
+CMD0055372,2024-01-01,C12720,Fès,Fès-Meknès,Alimentation,Thé,1,60.89,0,Carte bancaire,3.0,4.0,Livrée
+CMD0055905,2024-01-01,C08612,Fès,Fès-Meknès,Alimentation,Dattes,1,55.18,10,Paiement à la livraison,2.0,4.0,Livrée
+CMD0056402,2024-01-01,C12290,Marrakech,Marrakech-Safi,Beauté,Huile d'argan,1,168.17,5,Paiement à la livraison,9.0,4.0,Livrée
+CMD0056505,2024-01-01,C18873,Laâyoune,Laâyoune-Sakia El Hamra,Beauté,Shampoing,1,66.91,5,Carte bancaire,8.0,3.0,Livrée
+CMD0057734,2024-01-01,C04605,Marrakech,Marrakech-Safi,Sport,Haltères,1,223.83,0,Carte bancaire,2.0,3.0,Retournée
+CMD0058373,2024-01-01,C37864,Tétouan,Tanger-Tétouan-Al Hoceïma,Électronique,Écouteurs,2,351.37,0,Portefeuille mobile,6.0,3.0,Retournée
+CMD0058571,2024-01-01,C35667,Fès,Fès-Meknès,Beauté,Shampoing,1,58.76,5,Paiement à la livraison,4.0,3.0,Livrée
+CMD0058673,2024-01-01,C10000,Laâyoune,Laâyoune-Sakia El Hamra,Informatique,Disque externe,3,661.97,10,Paiement à la livraison,4.0,2.0,Livrée
+CMD0059702,2024-01-01,C37278,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Crème,1,128.04,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0060524,2024-01-01,C18079,Meknès,Fès-Meknès,Électronique,Smartphone,1,3514.35,0,Paiement à la livraison,7.0,4.0,Livrée
+CMD0060618,2024-01-01,C25580,Agadir,Souss-Massa,Sport,Vélo,1,2788.62,0,Virement,,,Annulée
+CMD0060995,2024-01-01,C12904,Marrakech,Marrakech-Safi,Mode,Djellaba,4,716.87,0,Paiement à la livraison,6.0,4.0,Livrée
+CMD0061408,2024-01-01,C34241,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Cafetière,1,334.75,0,Carte bancaire,6.0,2.0,Livrée
+CMD0061680,2024-01-01,C03526,Salé,Rabat-Salé-Kénitra,Beauté,Shampoing,4,74.67,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0061911,2024-01-01,C09860,Rabat,Rabat-Salé-Kénitra,Alimentation,Miel,1,138.15,0,Paiement à la livraison,2.0,3.0,Livrée
+CMD0062101,2024-01-01,C12333,Marrakech,Marrakech-Safi,Électronique,Écouteurs,1,444.87,15,Paiement à la livraison,4.0,4.0,Livrée
+CMD0062150,2024-01-01,C31238,Agadir,Souss-Massa,Alimentation,Huile d'olive,1,122.28,5,Paiement à la livraison,6.0,4.0,Livrée
+CMD0062256,2024-01-01,C09993,Casablanca,Casablanca-Settat,Beauté,Shampoing,1,70.81,0,Carte bancaire,1.0,4.0,Livrée
+CMD0062656,2024-01-01,C09642,Béni Mellal,Béni Mellal-Khénifra,Alimentation,Thé,1,48.23,0,Portefeuille mobile,7.0,3.0,Livrée
+CMD0062717,2024-01-01,C37737,Casablanca,Casablanca-Settat,Mode,Baskets,1,559.66,20,Paiement à la livraison,4.0,3.0,Livrée
+CMD0063176,2024-01-01,C14553,Casablanca,Casablanca-Settat,Alimentation,Miel,1,140.95,0,Carte bancaire,2.0,4.0,Livrée
+CMD0065042,2024-01-01,C13020,Rabat,Rabat-Salé-Kénitra,Alimentation,Dattes,1,64.77,0,Carte bancaire,,,Annulée
+CMD0065271,2024-01-01,C19153,Marrakech,Marrakech-Safi,Électronique,Smartwatch,5,823.75,30,Paiement à la livraison,4.0,5.0,Livrée
+CMD0065594,2024-01-01,C31951,Casablanca,Casablanca-Settat,Mode,Baskets,1,484.12,0,Portefeuille mobile,2.0,4.0,Livrée
+CMD0066189,2024-01-01,C06542,Laâyoune,Laâyoune-Sakia El Hamra,Mode,Jean,2,397.55,15,Paiement à la livraison,5.0,2.0,Livrée
+CMD0067029,2024-01-01,C33016,Marrakech,Marrakech-Safi,Mode,Djellaba,2,794.6,5,Paiement à la livraison,8.0,2.0,Livrée
+CMD0068502,2024-01-01,C27139,Casablanca,Casablanca-Settat,Maison,Cafetière,1,353.63,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0069754,2024-01-01,C21711,Casablanca,Casablanca-Settat,Maison,Aspirateur,2,1340.47,0,Carte bancaire,1.0,4.0,Livrée
+CMD0070411,2024-01-01,C35079,Oujda,Oriental,Mode,Djellaba,2,716.22,15,Paiement à la livraison,6.0,4.0,Livrée
+CMD0070422,2024-01-01,C14910,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Crème,1,183.83,0,Carte bancaire,2.0,5.0,Livrée
+CMD0071416,2024-01-01,C12288,Kénitra,Rabat-Salé-Kénitra,Fournitures,Stylos,1,25.34,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0071723,2024-01-01,C22071,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Tapis de yoga,2,185.13,0,Paiement à la livraison,3.0,3.0,Livrée
+CMD0072533,2024-01-01,C26129,Tanger,Tanger-Tétouan-Al Hoceïma,Alimentation,Thé,2,48.92,0,Paiement à la livraison,5.0,3.0,Livrée
+CMD0072533,2024-01-01,C26129,Tanger,Tanger-Tétouan-Al Hoceïma,Alimentation,Thé,2,48.92,0,Paiement à la livraison,5.0,3.0,Livrée
+CMD0072563,2024-01-01,C35777,Témara,Rabat-Salé-Kénitra,Maison,Lampe,1,207.4,20,Paiement à la livraison,1.0,5.0,Retournée
+CMD0072641,2024-01-01,C13014,Fès,Fès-Meknès,Mode,T-shirt,1,141.13,15,Paiement à la livraison,2.0,5.0,Livrée
+CMD0072971,2024-01-01,C37647,Salé,Rabat-Salé-Kénitra,Maison,Cafetière,1,413.57,15,Carte bancaire,3.0,4.0,Livrée
+CMD0072991,2024-01-01,C12439,Salé,Rabat-Salé-Kénitra,Informatique,Ordinateur portable,2,8991.65,15,Carte bancaire,7.0,3.0,Livrée
+CMD0074286,2024-01-01,C02138,Salé,Rabat-Salé-Kénitra,Sport,Haltères,1,244.85,5,Carte bancaire,,,Annulée
+CMD0074721,2024-01-01,C08380,Meknès,Fès-Meknès,Alimentation,Huile d'olive,1,115.38,15,Paiement à la livraison,3.0,5.0,Livrée
+CMD0076048,2024-01-01,C25523,Salé,Rabat-Salé-Kénitra,Beauté,Huile d'argan,6,169.6,15,Carte bancaire,2.0,4.0,Livrée
+CMD0076110,2024-01-01,C05504,Laâyoune,Laâyoune-Sakia El Hamra,Maison,Aspirateur,1,1334.02,10,Paiement à la livraison,8.0,3.0,Livrée
+CMD0076550,2024-01-01,C24429,Tétouan,Tanger-Tétouan-Al Hoceïma,Maison,Service de vaisselle,1,332.14,10,Paiement à la livraison,3.0,5.0,Livrée
+CMD0076926,2024-01-01,C39954,Agadir,Souss-Massa,Alimentation,Huile d'olive,3,124.8,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0077137,2024-01-01,C07868,Tétouan,Tanger-Tétouan-Al Hoceïma,Mode,Jean,1,387.97,10,Carte bancaire,3.0,4.0,Livrée
+CMD0078039,2024-01-01,C00127,Marrakech,Marrakech-Safi,Sport,Ballon,1,102.5,5,Paiement à la livraison,4.0,4.0,Livrée
+CMD0079231,2024-01-01,C07717,Rabat,Rabat-Salé-Kénitra,Mode,Baskets,2,601.45,0,Carte bancaire,5.0,3.0,Livrée
+CMD0081665,2024-01-01,C36155,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Écouteurs,2,393.25,10,Paiement à la livraison,3.0,5.0,Livrée
+CMD0081803,2024-01-01,C29742,Kénitra,Rabat-Salé-Kénitra,Mode,Baskets,2,473.29,5,Carte bancaire,1.0,4.0,Livrée
+CMD0082011,2024-01-01,C19381,Casablanca,Casablanca-Settat,Informatique,Clavier,2,288.19,5,Paiement à la livraison,4.0,3.0,Livrée
+CMD0082256,2024-01-01,C27629,Marrakech,Marrakech-Safi,Mode,Baskets,3,524.61,0,Carte bancaire,6.0,4.0,Livrée
+CMD0082556,2024-01-01,C28095,Salé,Rabat-Salé-Kénitra,Sport,Ballon,2,124.21,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0082874,2024-01-01,C18825,Casablanca,Casablanca-Settat,Sport,Tapis de yoga,1,179.42,10,Carte bancaire,2.0,3.0,Livrée
+CMD0084532,2024-01-01,C16497,Meknès,Fès-Meknès,Alimentation,Thé,3,51.36,5,Paiement à la livraison,,,Annulée
+CMD0084587,2024-01-01,C37038,Rabat,Rabat-Salé-Kénitra,Informatique,Disque externe,1,783.76,0,Paiement à la livraison,1.0,,Livrée
+CMD0084751,2024-01-01,C01549,Rabat,Rabat-Salé-Kénitra,Électronique,Smartwatch,1,880.71,10,Virement,1.0,4.0,Livrée
+CMD0084887,2024-01-01,C05513,Tétouan,Tanger-Tétouan-Al Hoceïma,Électronique,Smartwatch,1,834.48,10,Virement,5.0,4.0,Livrée
+CMD0085155,2024-01-01,C26594,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Lampe,2,217.33,0,Paiement à la livraison,7.0,4.0,Livrée
+CMD0085828,2024-01-01,C04238,Marrakech,Marrakech-Safi,Maison,Service de vaisselle,1,355.62,0,Paiement à la livraison,3.0,3.0,Livrée
+CMD0086464,2024-01-01,C19435,Casablanca,Casablanca-Settat,Beauté,Parfum,1,466.41,0,Carte bancaire,4.0,4.0,Livrée
+CMD0086552,2024-01-01,C07672,Casablanca,Casablanca-Settat,Électronique,Chargeur,1,134.7,0,Carte bancaire,,,Annulée
+CMD0086565,2024-01-01,C14408,Témara,Rabat-Salé-Kénitra,Électronique,Smartwatch,2,878.99,5,Carte bancaire,4.0,4.0,Livrée
+CMD0086717,2024-01-01,C33826,Casablanca,Casablanca-Settat,Électronique,Smartwatch,1,824.08,20,Paiement à la livraison,3.0,3.0,Livrée
+CMD0088052,2024-01-01,C14457,Laâyoune,Laâyoune-Sakia El Hamra,Fournitures,Stylos,1,25.77,0,Paiement à la livraison,3.0,3.0,Livrée
+CMD0088285,2024-01-01,C03216,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Haltères,1,270.98,0,Paiement à la livraison,3.0,4.0,Retournée
+CMD0088737,2024-01-01,C37360,Rabat,Rabat-Salé-Kénitra,Alimentation,Huile d'olive,2,145.77,10,Carte bancaire,3.0,4.0,Livrée
+CMD0089005,2024-01-01,C23093,Meknès,Fès-Meknès,Beauté,Parfum,2,552.68,5,Paiement à la livraison,,,Annulée
+CMD0089147,2024-01-01,C21606,Marrakech,Marrakech-Safi,Mode,T-shirt,1,169.79,20,Paiement à la livraison,3.0,4.0,Livrée
+CMD0089743,2024-01-01,C25563,Agadir,Souss-Massa,Électronique,Smartphone,1,3159.01,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0090312,2024-01-01,C08202,Fès,Fès-Meknès,Mode,Baskets,1,489.63,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0090962,2024-01-01,C09852,Casablanca,Casablanca-Settat,Mode,Jean,1,327.25,20,Paiement à la livraison,2.0,5.0,Livrée
+CMD0091947,2024-01-01,C19586,Casablanca,Casablanca-Settat,Informatique,Souris,1,163.23,0,Paiement à la livraison,2.0,3.0,Livrée
+CMD0092627,2024-01-01,C34906,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Lampe,1,190.97,10,Carte bancaire,3.0,4.0,Livrée
+CMD0092868,2024-01-01,C27864,Marrakech,Marrakech-Safi,Maison,Aspirateur,2,1389.67,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0092939,2024-01-01,C01592,Marrakech,Marrakech-Safi,Alimentation,Miel,2,147.52,0,Paiement à la livraison,5.0,5.0,Livrée
+CMD0093149,2024-01-01,C34048,Salé,Rabat-Salé-Kénitra,Sport,Haltères,1,196.51,10,Carte bancaire,4.0,4.0,Livrée
+CMD0094761,2024-01-01,C02725,Casablanca,Casablanca-Settat,Informatique,Ordinateur portable,2,8130.88,0,Carte bancaire,3.0,3.0,Retournée
+CMD0095013,2024-01-01,C02744,Casablanca,Casablanca-Settat,Mode,Baskets,1,466.2,0,Carte bancaire,2.0,5.0,Livrée
+CMD0095561,2024-01-01,C29317,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Vélo,1,3079.73,0,Carte bancaire,3.0,4.0,Livrée
+CMD0095804,2024-01-01,C35354,Kénitra,Rabat-Salé-Kénitra,Alimentation,Huile d'olive,1,104.01,0,Portefeuille mobile,5.0,3.0,Livrée
+CMD0095923,2024-01-01,C23844,Casablanca,Casablanca-Settat,Mode,Jean,2,385.45,0,Carte bancaire,3.0,5.0,Livrée
+CMD0096735,2024-01-01,C22587,Marrakech,Marrakech-Safi,Mode,T-shirt,1,169.7,0,Carte bancaire,4.0,4.0,Livrée
+CMD0096947,2024-01-01,C02888,Kénitra,Rabat-Salé-Kénitra,Mode,T-shirt,1,125.03,0,Paiement à la livraison,3.0,2.0,Livrée
+CMD0097730,2024-01-01,C32019,Rabat,Rabat-Salé-Kénitra,Mode,T-shirt,1,132.28,10,Paiement à la livraison,1.0,4.0,Livrée
+CMD0099166,2024-01-01,C12043,Agadir,Souss-Massa,Informatique,Clavier,6,239.83,15,Paiement à la livraison,1.0,4.0,Livrée
+CMD0099652,2024-01-01,C26927,Agadir,Souss-Massa,Électronique,Smartphone,1,2830.78,10,Carte bancaire,7.0,2.0,Retournée
+CMD0099862,2024-01-01,C08049,Marrakech,Marrakech-Safi,Mode,T-shirt,1,160.47,15,Paiement à la livraison,6.0,5.0,Livrée
+CMD0100667,2024-01-01,C03469,Salé,Rabat-Salé-Kénitra,Électronique,Smartphone,1,2572.34,20,Carte bancaire,1.0,3.0,Livrée
+CMD0101732,2024-01-01,C39061,Casablanca,Casablanca-Settat,Beauté,Parfum,2,555.79,15,Carte bancaire,2.0,4.0,Livrée
+CMD0101958,2024-01-01,C25380,Meknès,Fès-Meknès,Mode,T-shirt,3,139.03,0,Portefeuille mobile,3.0,5.0,Livrée
+CMD0102019,2024-01-01,C08257,Casablanca,Casablanca-Settat,Fournitures,Cartable,1,227.25,10,Carte bancaire,1.0,4.0,Livrée
+CMD0102343,2024-01-01,C35718,Casablanca,Casablanca-Settat,Sport,Tapis de yoga,1,143.31,5,Carte bancaire,1.0,4.0,Retournée
+CMD0102837,2024-01-01,C07950,Rabat,Rabat-Salé-Kénitra,Alimentation,Thé,4,44.45,5,Carte bancaire,2.0,4.0,Livrée
+CMD0102902,2024-01-01,C17854,Rabat,Rabat-Salé-Kénitra,Mode,T-shirt,1,162.7,10,Paiement à la livraison,2.0,5.0,Livrée
+CMD0103148,2024-01-01,C27541,Casablanca,Casablanca-Settat,Sport,Haltères,1,224.15,0,Paiement à la livraison,3.0,3.0,Livrée
+CMD0103534,2024-01-01,C29006,Casablanca,Casablanca-Settat,Alimentation,Thé,1,43.88,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0103717,2024-01-01,C20265,Marrakech,Marrakech-Safi,Alimentation,Miel,1,122.97,0,Paiement à la livraison,5.0,3.0,Retournée
+CMD0103790,2024-01-01,C02482,Rabat,Rabat-Salé-Kénitra,Électronique,Écouteurs,1,362.73,0,Carte bancaire,5.0,4.0,Livrée
+CMD0104131,2024-01-01,C34285,Tétouan,Tanger-Tétouan-Al Hoceïma,Maison,Aspirateur,1,1273.86,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0104217,2024-01-01,C32613,Laâyoune,Laâyoune-Sakia El Hamra,Électronique,Chargeur,1,101.44,15,Carte bancaire,2.0,4.0,Livrée
+CMD0104362,2024-01-01,C28275,Rabat,Rabat-Salé-Kénitra,Électronique,Écouteurs,2,280.75,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0105120,2024-01-01,C33175,Témara,Rabat-Salé-Kénitra,Sport,Vélo,1,2487.89,10,Paiement à la livraison,,,Annulée
+CMD0105376,2024-01-01,C13358,Fès,Fès-Meknès,Mode,Djellaba,2,599.46,0,Carte bancaire,,,Annulée
+CMD0105800,2024-01-01,C13956,Témara,Rabat-Salé-Kénitra,Mode,T-shirt,1,151.91,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0106250,2024-01-01,C13919,Fès,Fès-Meknès,Mode,Djellaba,1,642.96,0,Carte bancaire,6.0,3.0,Livrée
+CMD0106591,2024-01-01,C27346,Casablanca,Casablanca-Settat,Informatique,Disque externe,1,678.05,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0107297,2024-01-01,C02783,Tétouan,Tanger-Tétouan-Al Hoceïma,Informatique,Clavier,2,273.57,10,Paiement à la livraison,7.0,4.0,Livrée
+CMD0107647,2024-01-01,C36308,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Aspirateur,2,1383.92,5,Carte bancaire,4.0,5.0,Livrée
+CMD0108079,2024-01-01,C29892,Marrakech,Marrakech-Safi,Mode,Djellaba,1,593.5,0,Carte bancaire,3.0,4.0,Retournée
+CMD0108791,2024-01-01,C34870,Marrakech,Marrakech-Safi,Beauté,Crème,1,145.08,0,Paiement à la livraison,6.0,4.0,Livrée
+CMD0108810,2024-01-01,C17666,Tanger,Tanger-Tétouan-Al Hoceïma,Alimentation,Dattes,2,62.21,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0108954,2024-01-01,C22567,Rabat,Rabat-Salé-Kénitra,Maison,Aspirateur,1,1248.34,0,Paiement à la livraison,7.0,3.0,Livrée
+CMD0109275,2024-01-01,C15403,Tétouan,Tanger-Tétouan-Al Hoceïma,Beauté,Parfum,2,468.09,10,Paiement à la livraison,6.0,5.0,Livrée
+CMD0109289,2024-01-01,C08655,Fès,Fès-Meknès,Mode,T-shirt,1,143.94,0,Carte bancaire,3.0,5.0,Livrée
+CMD0109962,2024-01-01,C34847,Témara,Rabat-Salé-Kénitra,Mode,Djellaba,2,709.97,30,Paiement à la livraison,4.0,3.0,Livrée
+CMD0110786,2024-01-01,C06479,Casablanca,Casablanca-Settat,Maison,Service de vaisselle,2,365.75,5,Virement,3.0,4.0,Livrée
+CMD0110930,2024-01-01,C04590,Oujda,Oriental,Alimentation,Thé,1,43.73,0,Carte bancaire,3.0,4.0,Livrée
+CMD0112377,2024-01-01,C24847,Kénitra,Rabat-Salé-Kénitra,Alimentation,Dattes,6,64.92,30,Paiement à la livraison,2.0,4.0,Livrée
+CMD0112727,2024-01-01,C34708,Rabat,Rabat-Salé-Kénitra,Électronique,Chargeur,1,112.69,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0112727,2024-01-01,C34708,Rabat,Rabat-Salé-Kénitra,Électronique,Chargeur,1,112.69,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0112737,2024-01-01,C39467,Rabat,Rabat-Salé-Kénitra,Sport,Haltères,5,228.39,0,Paiement à la livraison,2.0,3.0,Livrée
+CMD0115642,2024-01-01,C23172,Casablanca,Casablanca-Settat,Sport,Vélo,1,2631.94,0,Carte bancaire,2.0,5.0,Livrée
+CMD0115929,2024-01-01,C01201,Casablanca,Casablanca-Settat,Alimentation,Miel,1,165.31,20,Paiement à la livraison,3.0,4.0,Livrée
+CMD0116301,2024-01-01,C12206,Marrakech,Marrakech-Safi,Sport,Haltères,1,246.47,0,Carte bancaire,6.0,4.0,Livrée
+CMD0116619,2024-01-01,C32660,Casablanca,Casablanca-Settat,Informatique,Ordinateur portable,2,8101.02,10,Paiement à la livraison,4.0,4.0,Livrée
+CMD0117206,2024-01-01,C02431,Meknès,Fès-Meknès,Électronique,Smartphone,3,3307.6,10,Paiement à la livraison,4.0,5.0,Livrée
+CMD0117269,2024-01-01,C13106,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,1,103.29,0,Carte bancaire,3.0,3.0,Livrée
+CMD0118495,2024-01-01,C17438,Kénitra,Rabat-Salé-Kénitra,Électronique,Écouteurs,1,328.96,10,Carte bancaire,2.0,3.0,Retournée
+CMD0120826,2024-01-01,C16011,Salé,Rabat-Salé-Kénitra,Mode,Djellaba,1,925.55,15,Carte bancaire,3.0,5.0,Livrée
+CMD0121167,2024-01-01,C16436,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Shampoing,1,52.58,0,Carte bancaire,4.0,4.0,Livrée
+CMD0121633,2024-01-01,C21738,Rabat,Rabat-Salé-Kénitra,Mode,Jean,2,394.7,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0122644,2024-01-01,C35262,Casablanca,Casablanca-Settat,Sport,Haltères,1,253.84,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0122693,2024-01-01,C30966,Meknès,Fès-Meknès,Beauté,Parfum,1,484.97,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0123347,2024-01-01,C04928,Kénitra,Rabat-Salé-Kénitra,Électronique,Chargeur,1,133.58,0,Carte bancaire,2.0,4.0,Livrée
+CMD0123361,2024-01-01,C13577,Agadir,Souss-Massa,Alimentation,Miel,1,153.46,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0124608,2024-01-01,C05754,Casablanca,Casablanca-Settat,Électronique,Chargeur,4,100.4,10,Paiement à la livraison,1.0,4.0,Livrée
+CMD0125309,2024-01-01,C27294,Casablanca,Casablanca-Settat,Électronique,Smartwatch,1,799.83,0,Carte bancaire,3.0,4.0,Livrée
+CMD0126150,2024-01-01,C08347,Salé,Rabat-Salé-Kénitra,Alimentation,Miel,1,138.6,0,Paiement à la livraison,5.0,5.0,Livrée
+CMD0127091,2024-01-01,C33967,Marrakech,Marrakech-Safi,Alimentation,Thé,4,49.13,5,Paiement à la livraison,3.0,4.0,Retournée
+CMD0127165,2024-01-01,C25708,Agadir,Souss-Massa,Informatique,Souris,2,154.1,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0127763,2024-01-01,C26205,Meknès,Fès-Meknès,Beauté,Crème,2,166.57,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0128201,2024-01-01,C18783,Meknès,Fès-Meknès,Électronique,Smartwatch,1,859.98,10,Carte bancaire,5.0,5.0,Livrée
+CMD0128304,2024-01-01,C09237,Rabat,Rabat-Salé-Kénitra,Mode,Jean,1,316.12,10,Paiement à la livraison,5.0,5.0,Livrée
+CMD0128608,2024-01-01,C04272,Agadir,Souss-Massa,Alimentation,Thé,1,43.06,10,Paiement à la livraison,8.0,5.0,Livrée
+CMD0129723,2024-01-01,C02362,Casablanca,Casablanca-Settat,Mode,Jean,3,330.9,0,Paiement à la livraison,2.0,3.0,Livrée
+CMD0129962,2024-01-01,C28785,Meknès,Fès-Meknès,Électronique,Smartphone,1,2891.45,0,Paiement à la livraison,6.0,3.0,Livrée
+CMD0130212,2024-01-01,C26378,Casablanca,Casablanca-Settat,Mode,Jean,1,447.49,10,Portefeuille mobile,4.0,4.0,Livrée
+CMD0130731,2024-01-01,C38151,Casablanca,Casablanca-Settat,Sport,Haltères,1,295.12,0,Paiement à la livraison,3.0,3.0,Livrée
+CMD0131038,2024-01-01,C34211,Casablanca,Casablanca-Settat,Alimentation,Thé,3,47.02,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0131075,2024-01-01,C21142,Rabat,Rabat-Salé-Kénitra,Maison,Cafetière,1,398.0,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0131422,2024-01-01,C27280,Marrakech,Marrakech-Safi,Électronique,Écouteurs,1,326.51,20,Virement,5.0,4.0,Livrée
+CMD0131938,2024-01-01,C28497,Oujda,Oriental,Électronique,Écouteurs,1,355.54,0,Virement,6.0,4.0,Livrée
+CMD0132201,2024-01-01,C25200,Rabat,Rabat-Salé-Kénitra,Électronique,Chargeur,1,116.51,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0133219,2024-01-01,C02482,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Chargeur,1,134.3,5,Paiement à la livraison,4.0,5.0,Livrée
+CMD0134601,2024-01-01,C24709,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Parfum,2,390.89,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0134897,2024-01-01,C09831,Rabat,Rabat-Salé-Kénitra,Maison,Service de vaisselle,2,319.68,30,Virement,3.0,3.0,Livrée
+CMD0135150,2024-01-01,C18438,Témara,Rabat-Salé-Kénitra,Fournitures,Cahiers,1,27.15,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0135483,2024-01-01,C23000,Kénitra,Rabat-Salé-Kénitra,Sport,Tapis de yoga,2,159.52,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0136111,2024-01-01,C33462,Salé,Rabat-Salé-Kénitra,Alimentation,Thé,1,52.35,0,Paiement à la livraison,5.0,2.0,Livrée
+CMD0136251,2024-01-01,C08163,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,Baskets,2,595.15,0,Paiement à la livraison,9.0,3.0,Livrée
+CMD0136959,2024-01-01,C30621,Fès,Fès-Meknès,Alimentation,Miel,1,163.92,10,Carte bancaire,3.0,3.0,Livrée
+CMD0137015,2024-01-01,C12417,Tétouan,Tanger-Tétouan-Al Hoceïma,Informatique,Disque externe,1,733.97,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0137212,2024-01-01,C09674,Casablanca,Casablanca-Settat,Sport,Ballon,1,131.05,10,Virement,4.0,3.0,Livrée
+CMD0137276,2024-01-01,C35528,Casablanca,Casablanca-Settat,Mode,Jean,5,385.36,5,Paiement à la livraison,1.0,3.0,Livrée
+CMD0138216,2024-01-01,C06684,Casablanca,Casablanca-Settat,Informatique,Souris,1,145.16,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0138351,2024-01-01,C21879,Marrakech,Marrakech-Safi,Informatique,Clavier,1,309.35,10,Paiement à la livraison,6.0,3.0,Livrée
+CMD0139050,2024-01-01,C33079,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Ballon,1,141.75,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0139115,2024-01-01,C10508,Oujda,Oriental,Sport,Vélo,1,2421.72,0,Paiement à la livraison,5.0,5.0,Livrée
+CMD0139298,2024-01-01,C05176,Fès,Fès-Meknès,Alimentation,Thé,1,51.04,0,Carte bancaire,2.0,4.0,Livrée
+CMD0139735,2024-01-01,C07427,Rabat,Rabat-Salé-Kénitra,Alimentation,Dattes,1,71.36,10,Paiement à la livraison,3.0,5.0,Livrée
+CMD0140065,2024-01-01,C14551,Béni Mellal,Béni Mellal-Khénifra,Informatique,Clavier,3,253.64,0,Virement,2.0,3.0,Livrée
+CMD0140160,2024-01-01,C23861,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Ballon,2,111.54,0,Paiement à la livraison,6.0,3.0,Livrée
+CMD0141614,2024-01-01,C15211,Témara,Rabat-Salé-Kénitra,Mode,Jean,2,316.13,0,Carte bancaire,2.0,4.0,Livrée
+CMD0141798,2024-01-01,C37047,Marrakech,Marrakech-Safi,Maison,Cafetière,1,485.26,0,Paiement à la livraison,6.0,3.0,Livrée
+CMD0141933,2024-01-01,C07370,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,T-shirt,1,146.39,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0142010,2024-01-01,C04650,Casablanca,Casablanca-Settat,Informatique,Disque externe,4,815.05,10,Paiement à la livraison,8.0,4.0,Livrée
+CMD0142223,2024-01-01,C10176,Kénitra,Rabat-Salé-Kénitra,Maison,Aspirateur,1,1309.41,0,Carte bancaire,,,Annulée
+CMD0142316,2024-01-01,C07877,Rabat,Rabat-Salé-Kénitra,Maison,Lampe,1,203.67,0,Virement,3.0,4.0,Livrée
+CMD0142824,2024-01-01,C08243,Marrakech,Marrakech-Safi,Mode,Baskets,1,530.57,20,Paiement à la livraison,3.0,5.0,Retournée
+CMD0143028,2024-01-01,C30081,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,T-shirt,1,113.11,20,Paiement à la livraison,2.0,4.0,Livrée
+CMD0143210,2024-01-01,C34172,Meknès,Fès-Meknès,Beauté,Shampoing,2,65.9,0,Carte bancaire,5.0,3.0,Livrée
+CMD0143228,2024-01-01,C06583,Témara,Rabat-Salé-Kénitra,Beauté,Parfum,1,569.42,5,Paiement à la livraison,,,Annulée
+CMD0143761,2024-01-01,C27159,Casablanca,Casablanca-Settat,Sport,Ballon,2,122.97,10,Paiement à la livraison,3.0,5.0,Livrée
+CMD0144379,2024-01-01,C17297,Oujda,Oriental,Fournitures,Cahiers,1,29.26,5,Paiement à la livraison,2.0,5.0,Livrée
+CMD0144487,2024-01-01,C06836,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Aspirateur,1,1087.94,20,Carte bancaire,3.0,4.0,Livrée
+CMD0144606,2024-01-01,C16446,Rabat,Rabat-Salé-Kénitra,Informatique,Ordinateur portable,1,5552.15,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0144876,2024-01-01,C10675,Casablanca,Casablanca-Settat,Mode,T-shirt,2,161.38,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0145037,2024-01-01,C11107,Laâyoune,Laâyoune-Sakia El Hamra,Beauté,Crème,1,155.6,10,Carte bancaire,5.0,4.0,Livrée
+CMD0145803,2024-01-01,C24677,Salé,Rabat-Salé-Kénitra,Informatique,Souris,1,154.88,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0146071,2024-01-01,C14953,Casablanca,Casablanca-Settat,Informatique,Clavier,1,236.86,0,Paiement à la livraison,2.0,3.0,Livrée
+CMD0146433,2024-01-01,C04929,Tétouan,Tanger-Tétouan-Al Hoceïma,Beauté,Parfum,1,665.8,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0146767,2024-01-01,C01418,Marrakech,Marrakech-Safi,Mode,T-shirt,2,117.39,0,Carte bancaire,1.0,3.0,Livrée
+CMD0147291,2024-01-01,C18011,Salé,Rabat-Salé-Kénitra,Maison,Lampe,1,193.64,0,Paiement à la livraison,2.0,3.0,Livrée
+CMD0149002,2024-01-01,C18226,Béni Mellal,Béni Mellal-Khénifra,Alimentation,Huile d'olive,1,115.98,0,Virement,5.0,2.0,Livrée
+CMD0149756,2024-01-01,C28505,Salé,Rabat-Salé-Kénitra,Maison,Service de vaisselle,1,332.89,0,Carte bancaire,3.0,5.0,Livrée
+CMD0149802,2024-01-01,C20138,Casablanca,Casablanca-Settat,Informatique,Disque externe,5,782.49,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0150260,2024-01-01,C09455,Rabat,Rabat-Salé-Kénitra,Alimentation,Miel,2,131.73,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0150879,2024-01-01,C12099,Béni Mellal,Béni Mellal-Khénifra,Alimentation,Huile d'olive,1,122.61,10,Paiement à la livraison,5.0,5.0,Livrée
+CMD0151157,2024-01-01,C05804,Oujda,Oriental,Fournitures,Cartable,1,261.18,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0151237,2024-01-01,C34103,Fès,Fès-Meknès,Informatique,Souris,1,173.16,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0151266,2024-01-01,C24755,Meknès,Fès-Meknès,Fournitures,Cartable,1,262.76,0,Virement,5.0,4.0,Livrée
+CMD0151483,2024-01-01,C30341,Rabat,Rabat-Salé-Kénitra,Alimentation,Dattes,1,63.37,5,Paiement à la livraison,3.0,4.0,Livrée
+CMD0152339,2024-01-01,C07347,Agadir,Souss-Massa,Sport,Haltères,1,262.39,15,Paiement à la livraison,3.0,5.0,Livrée
+CMD0152383,2024-01-01,C36202,Meknès,Fès-Meknès,Fournitures,Stylos,2,23.79,0,Carte bancaire,5.0,4.0,Livrée
+CMD0152690,2024-01-01,C01665,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Service de vaisselle,2,306.86,20,Carte bancaire,3.0,4.0,Livrée
+CMD0152832,2024-01-01,C39441,Béni Mellal,Béni Mellal-Khénifra,Alimentation,Huile d'olive,2,109.81,5,Carte bancaire,7.0,3.0,Livrée
+CMD0154453,2024-01-01,C27567,Fès,Fès-Meknès,Électronique,Écouteurs,1,369.17,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0155793,2024-01-01,C38059,Marrakech,Marrakech-Safi,Mode,Baskets,1,466.28,0,Carte bancaire,3.0,4.0,Livrée
+CMD0156014,2024-01-01,C30044,Salé,Rabat-Salé-Kénitra,Beauté,Shampoing,2,68.02,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0156296,2024-01-01,C09916,Rabat,Rabat-Salé-Kénitra,Beauté,Shampoing,4,66.87,20,Paiement à la livraison,,,Annulée
+CMD0157012,2024-01-01,C05766,Béni Mellal,Béni Mellal-Khénifra,Beauté,Huile d'argan,1,149.82,30,Paiement à la livraison,4.0,4.0,Livrée
+CMD0157050,2024-01-01,C39604,Béni Mellal,Béni Mellal-Khénifra,Informatique,Disque externe,1,635.64,0,Carte bancaire,4.0,5.0,Livrée
+CMD0157525,2024-01-01,C11518,Rabat,Rabat-Salé-Kénitra,Beauté,Huile d'argan,2,179.96,10,Paiement à la livraison,4.0,2.0,Livrée
+CMD0157630,2024-01-01,C19841,Salé,Rabat-Salé-Kénitra,Électronique,Smartwatch,1,833.99,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0158571,2024-01-01,C05648,Marrakech,Marrakech-Safi,Informatique,Clavier,1,274.42,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0159347,2024-01-01,C24832,Casablanca,Casablanca-Settat,Fournitures,Calculatrice,1,111.65,0,Paiement à la livraison,3.0,3.0,Livrée
+CMD0160852,2024-01-01,C21463,Casablanca,Casablanca-Settat,Sport,Tapis de yoga,2,160.64,0,Carte bancaire,2.0,4.0,Livrée
+CMD0161300,2024-01-01,C24588,Marrakech,Marrakech-Safi,Beauté,Parfum,2,504.34,20,Paiement à la livraison,9.0,4.0,Retournée
+CMD0161476,2024-01-01,C28851,Rabat,Rabat-Salé-Kénitra,Électronique,Chargeur,2,110.32,0,Portefeuille mobile,3.0,3.0,Livrée
+CMD0161972,2024-01-01,C30330,Tétouan,Tanger-Tétouan-Al Hoceïma,Maison,Aspirateur,3,1265.63,0,Carte bancaire,8.0,4.0,Livrée
+CMD0162061,2024-01-01,C08285,Casablanca,Casablanca-Settat,Alimentation,Thé,2,47.02,10,Carte bancaire,4.0,5.0,Livrée
+CMD0162499,2024-01-01,C01453,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Huile d'argan,1,154.1,0,Paiement à la livraison,6.0,3.0,Livrée
+CMD0162849,2024-01-01,C08326,Fès,Fès-Meknès,Beauté,Parfum,2,461.78,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0162849,2024-01-01,C08326,Fès,Fès-Meknès,Beauté,Parfum,2,461.78,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0163533,2024-01-01,C39045,Marrakech,Marrakech-Safi,Informatique,Ordinateur portable,1,8055.73,10,Paiement à la livraison,5.0,4.0,Livrée
+CMD0163668,2024-01-01,C18514,Oujda,Oriental,Alimentation,Thé,1,65.1,10,Paiement à la livraison,3.0,5.0,Livrée
+CMD0164052,2024-01-01,C27279,Casablanca,Casablanca-Settat,Électronique,Smartwatch,1,998.1,30,Paiement à la livraison,2.0,,Livrée
+CMD0164325,2024-01-01,C02211,Salé,Rabat-Salé-Kénitra,Sport,Ballon,3,130.79,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0164342,2024-01-01,C18953,Kénitra,Rabat-Salé-Kénitra,Alimentation,Dattes,1,79.02,0,Carte bancaire,1.0,5.0,Livrée
+CMD0165387,2024-01-01,C34629,Casablanca,Casablanca-Settat,Électronique,Chargeur,1,107.72,0,Carte bancaire,2.0,4.0,Livrée
+CMD0165460,2024-01-01,C06747,Rabat,Rabat-Salé-Kénitra,Informatique,Clavier,2,270.56,0,Carte bancaire,3.0,3.0,Livrée
+CMD0165981,2024-01-01,C20338,Kénitra,Rabat-Salé-Kénitra,Mode,Baskets,3,566.38,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0166615,2024-01-01,C39619,Rabat,Rabat-Salé-Kénitra,Mode,T-shirt,1,196.46,0,Carte bancaire,5.0,3.0,Livrée
+CMD0166727,2024-01-01,C03832,Marrakech,Marrakech-Safi,Alimentation,Dattes,1,68.28,15,Paiement à la livraison,4.0,2.0,Livrée
+CMD0167634,2024-01-01,C06642,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,2,109.66,10,Virement,2.0,4.0,Livrée
+CMD0168037,2024-01-01,C29512,Laâyoune,Laâyoune-Sakia El Hamra,Alimentation,Thé,2,46.15,0,Virement,,,Annulée
+CMD0169661,2024-01-01,C39460,Meknès,Fès-Meknès,Alimentation,Miel,1,155.13,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0170227,2024-01-01,C14025,Rabat,Rabat-Salé-Kénitra,Électronique,Smartwatch,1,1038.52,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0170712,2024-01-01,C06325,Casablanca,Casablanca-Settat,Maison,Service de vaisselle,1,351.27,0,Carte bancaire,5.0,3.0,Livrée
+CMD0170939,2024-01-01,C00263,Marrakech,Marrakech-Safi,Électronique,Smartwatch,1,958.03,0,Carte bancaire,6.0,3.0,Livrée
+CMD0171209,2024-01-01,C38637,Casablanca,Casablanca-Settat,Alimentation,Miel,1,139.0,10,Carte bancaire,2.0,3.0,Livrée
+CMD0172053,2024-01-01,C02311,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Ballon,1,139.43,20,Carte bancaire,2.0,5.0,Livrée
+CMD0172102,2024-01-01,C37295,Kénitra,Rabat-Salé-Kénitra,Électronique,Chargeur,1,128.07,5,Virement,3.0,4.0,Retournée
+CMD0172593,2024-01-01,C09691,Casablanca,Casablanca-Settat,Sport,Haltères,1,232.19,20,Carte bancaire,4.0,4.0,Livrée
+CMD0172858,2024-01-01,C25381,Rabat,Rabat-Salé-Kénitra,Électronique,Écouteurs,1,306.74,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0173085,2024-01-01,C01218,Marrakech,Marrakech-Safi,Mode,Baskets,2,520.52,10,Carte bancaire,5.0,5.0,Livrée
+CMD0173288,2024-01-01,C37258,Fès,Fès-Meknès,Maison,Aspirateur,1,1063.52,20,Paiement à la livraison,10.0,2.0,Livrée
+CMD0173393,2024-01-01,C14364,Béni Mellal,Béni Mellal-Khénifra,Alimentation,Dattes,2,58.39,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0173896,2024-01-01,C08800,Salé,Rabat-Salé-Kénitra,Mode,T-shirt,3,133.7,0,Paiement à la livraison,,,Annulée
+CMD0173995,2024-01-01,C04823,Tanger,Tanger-Tétouan-Al Hoceïma,Informatique,Ordinateur portable,3,7512.06,0,Carte bancaire,6.0,4.0,Livrée
+CMD0173995,2024-01-01,C04823,Tanger,Tanger-Tétouan-Al Hoceïma,Informatique,Ordinateur portable,3,7512.06,0,Carte bancaire,6.0,4.0,Livrée
+CMD0174345,2024-01-01,C35433,Oujda,Oriental,Informatique,Souris,2,168.72,0,Paiement à la livraison,6.0,3.0,Livrée
+CMD0174561,2024-01-01,C28726,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Chargeur,2,129.34,0,Carte bancaire,,,Annulée
+CMD0175911,2024-01-01,C15464,Casablanca,Casablanca-Settat,Fournitures,Cahiers,2,32.08,0,Virement,2.0,5.0,Livrée
+CMD0175947,2024-01-01,C39107,Témara,Rabat-Salé-Kénitra,Beauté,Shampoing,2,64.79,5,Carte bancaire,2.0,5.0,Livrée
+CMD0176093,2024-01-01,C33441,Tétouan,Tanger-Tétouan-Al Hoceïma,Mode,Baskets,2,580.14,0,Carte bancaire,5.0,3.0,Livrée
+CMD0176249,2024-01-01,C29197,Tétouan,Tanger-Tétouan-Al Hoceïma,Alimentation,Huile d'olive,3,97.43,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0176409,2024-01-01,C08627,Témara,Rabat-Salé-Kénitra,Mode,Baskets,5,704.57,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0176823,2024-01-01,C26270,Kénitra,Rabat-Salé-Kénitra,Maison,Service de vaisselle,1,368.3,0,Carte bancaire,4.0,4.0,Livrée
+CMD0177288,2024-01-01,C17076,Casablanca,Casablanca-Settat,Électronique,Écouteurs,1,349.37,0,Carte bancaire,1.0,5.0,Livrée
+CMD0177301,2024-01-01,C17204,Salé,Rabat-Salé-Kénitra,Fournitures,Cartable,1,221.9,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0177753,2024-01-01,C01100,Meknès,Fès-Meknès,Sport,Vélo,1,2270.39,20,Paiement à la livraison,3.0,4.0,Livrée
+CMD0178718,2024-01-01,C19268,Tétouan,Tanger-Tétouan-Al Hoceïma,Mode,Jean,2,316.59,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0179091,2024-01-01,C15423,Rabat,Rabat-Salé-Kénitra,Électronique,Smartwatch,1,901.0,0,Carte bancaire,2.0,4.0,Livrée
+CMD0179100,2024-01-01,C31135,Béni Mellal,Béni Mellal-Khénifra,Mode,Djellaba,2,637.39,5,Paiement à la livraison,,,Annulée
+CMD0179319,2024-01-01,C27942,Kénitra,Rabat-Salé-Kénitra,Mode,Jean,1,287.97,0,Carte bancaire,1.0,4.0,Livrée
+CMD0180809,2024-01-01,C21497,Rabat,Rabat-Salé-Kénitra,Mode,Djellaba,1,823.87,0,Paiement à la livraison,,,Annulée
+CMD0181816,2024-01-01,C10327,Marrakech,Marrakech-Safi,Mode,Djellaba,1,608.12,5,Carte bancaire,3.0,3.0,Livrée
+CMD0181876,2024-01-01,C19489,Tétouan,Tanger-Tétouan-Al Hoceïma,Beauté,Crème,2,130.5,20,Paiement à la livraison,3.0,3.0,Livrée
+CMD0182058,2024-01-01,C12071,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Smartphone,1,2611.57,10,Paiement à la livraison,5.0,5.0,Livrée
+CMD0182859,2024-01-01,C27147,Agadir,Souss-Massa,Maison,Service de vaisselle,1,367.61,0,Carte bancaire,7.0,4.0,Retournée
+CMD0183339,2024-01-01,C25357,Kénitra,Rabat-Salé-Kénitra,Électronique,Chargeur,1,125.44,10,Paiement à la livraison,4.0,3.0,Livrée
+CMD0183565,2024-01-01,C36339,Oujda,Oriental,Sport,Ballon,4,114.18,0,Paiement à la livraison,3.0,,Livrée
+CMD0184452,2024-01-01,C10865,Casablanca,Casablanca-Settat,Beauté,Shampoing,2,65.76,20,Carte bancaire,1.0,3.0,Livrée
+CMD0184932,2024-01-01,C29442,Rabat,Rabat-Salé-Kénitra,Maison,Lampe,1,160.97,5,Carte bancaire,1.0,5.0,Livrée
+CMD0185574,2024-01-01,C30195,Casablanca,Casablanca-Settat,Informatique,Disque externe,1,802.85,10,Paiement à la livraison,1.0,5.0,Livrée
+CMD0187185,2024-01-01,C38053,Casablanca,Casablanca-Settat,Beauté,Parfum,1,471.4,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0188091,2024-01-01,C38802,Salé,Rabat-Salé-Kénitra,Maison,Cafetière,1,423.23,0,Virement,3.0,3.0,Retournée
+CMD0188106,2024-01-01,C00156,Salé,Rabat-Salé-Kénitra,Fournitures,Stylos,1,20.65,5,Carte bancaire,2.0,5.0,Livrée
+CMD0188321,2024-01-01,C30042,Casablanca,Casablanca-Settat,Sport,Ballon,1,112.54,0,Carte bancaire,3.0,4.0,Livrée
+CMD0188719,2024-01-01,C25991,Béni Mellal,Béni Mellal-Khénifra,Beauté,Parfum,1,516.3,10,Carte bancaire,3.0,4.0,Livrée
+CMD0189047,2024-01-01,C30627,Casablanca,Casablanca-Settat,Alimentation,Dattes,1,68.62,30,Carte bancaire,2.0,3.0,Livrée
+CMD0189920,2024-01-01,C12334,Casablanca,Casablanca-Settat,Beauté,Parfum,1,574.44,0,Paiement à la livraison,3.0,3.0,Livrée
+CMD0190482,2024-01-01,C19377,Casablanca,Casablanca-Settat,Alimentation,Dattes,1,80.97,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0190656,2024-01-01,C00784,Agadir,Souss-Massa,Alimentation,Thé,2,39.13,5,Paiement à la livraison,2.0,4.0,Livrée
+CMD0190716,2024-01-01,C01485,Marrakech,Marrakech-Safi,Informatique,Ordinateur portable,1,6540.03,10,Paiement à la livraison,6.0,4.0,Livrée
+CMD0191056,2024-01-01,C26134,Casablanca,Casablanca-Settat,Maison,Cafetière,2,450.03,5,Carte bancaire,2.0,4.0,Livrée
+CMD0191729,2024-01-01,C30029,Casablanca,Casablanca-Settat,Fournitures,Calculatrice,2,149.63,0,Virement,3.0,2.0,Livrée
+CMD0191807,2024-01-01,C14657,,Fès-Meknès,Alimentation,Dattes,1,57.21,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0191961,2024-01-01,C10440,Fès,Fès-Meknès,Électronique,Smartwatch,1,749.98,10,Paiement à la livraison,1.0,4.0,Livrée
+CMD0192306,2024-01-01,C26325,Meknès,Fès-Meknès,Électronique,Écouteurs,1,313.32,0,Carte bancaire,2.0,5.0,Livrée
+CMD0192523,2024-01-01,C32055,Casablanca,Casablanca-Settat,Alimentation,Thé,1,54.75,10,Carte bancaire,2.0,5.0,Livrée
+CMD0193348,2024-01-01,C21572,Rabat,Rabat-Salé-Kénitra,Beauté,Huile d'argan,2,147.49,5,Paiement à la livraison,2.0,5.0,Livrée
+CMD0194248,2024-01-01,C38091,Tétouan,Tanger-Tétouan-Al Hoceïma,Mode,Djellaba,1,654.63,15,Paiement à la livraison,3.0,5.0,Livrée
+CMD0194276,2024-01-01,C05909,Casablanca,Casablanca-Settat,Sport,Haltères,1,249.02,5,Carte bancaire,1.0,5.0,Retournée
+CMD0194645,2024-01-01,C24242,Agadir,Souss-Massa,Beauté,Crème,1,158.71,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0194654,2024-01-01,C16136,Rabat,Rabat-Salé-Kénitra,Informatique,Souris,2,121.51,0,Paiement à la livraison,2.0,3.0,Livrée
+CMD0194798,2024-01-01,C06104,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Parfum,1,632.45,0,Paiement à la livraison,,,Annulée
+CMD0194853,2024-01-01,C35966,Oujda,Oriental,Informatique,Ordinateur portable,1,6177.53,5,Virement,4.0,4.0,Livrée
+CMD0195330,2024-01-01,C05411,Kénitra,Rabat-Salé-Kénitra,Maison,Aspirateur,2,1251.14,15,Carte bancaire,1.0,5.0,Livrée
+CMD0195427,2024-01-01,C02157,Témara,Rabat-Salé-Kénitra,Mode,Jean,1,515.38,0,Paiement à la livraison,2.0,3.0,Livrée
+CMD0195611,2024-01-01,C29509,Agadir,Souss-Massa,Beauté,Parfum,1,530.35,20,Paiement à la livraison,3.0,3.0,Livrée
+CMD0196039,2024-01-01,C13797,Rabat,Rabat-Salé-Kénitra,Mode,Djellaba,1,719.76,10,Paiement à la livraison,2.0,3.0,Livrée
+CMD0196615,2024-01-01,C36751,Tanger,Tanger-Tétouan-Al Hoceïma,Informatique,Clavier,1,266.56,10,Paiement à la livraison,,,Annulée
+CMD0197565,2024-01-01,C34238,Fès,Fès-Meknès,Informatique,Disque externe,1,552.73,0,Carte bancaire,5.0,3.0,Livrée
+CMD0197689,2024-01-01,C01135,Meknès,Fès-Meknès,Alimentation,Huile d'olive,1,114.01,0,Paiement à la livraison,,,Annulée
+CMD0198725,2024-01-01,C37934,Oujda,Oriental,Informatique,Clavier,1,242.15,15,Carte bancaire,2.0,2.0,Livrée
+CMD0198803,2024-01-01,C04770,Agadir,Souss-Massa,Fournitures,Cahiers,1,28.76,0,Carte bancaire,5.0,5.0,Livrée
+CMD0199172,2024-01-01,C10548,Rabat,Rabat-Salé-Kénitra,Mode,Jean,2,317.87,15,Portefeuille mobile,3.0,5.0,Livrée
+CMD0199390,2024-01-01,C05142,Salé,Rabat-Salé-Kénitra,Électronique,Smartphone,1,2997.39,10,Paiement à la livraison,1.0,4.0,Livrée
+CMD0199560,2024-01-01,C18028,Casablanca,Casablanca-Settat,Électronique,Smartwatch,2,880.75,0,Paiement à la livraison,6.0,3.0,Livrée
+CMD0199592,2024-01-01,C37082,Casablanca,Casablanca-Settat,Informatique,Disque externe,1,732.57,20,Carte bancaire,1.0,4.0,Livrée
+CMD0199670,2024-01-01,C29047,Fès,Fès-Meknès,Sport,Ballon,1,113.01,10,Carte bancaire,6.0,3.0,Livrée
+CMD0199688,2024-01-01,C15126,Fès,Fès-Meknès,Beauté,Shampoing,1,71.54,10,Carte bancaire,7.0,3.0,Livrée
+CMD0200050,2024-01-01,C04677,Marrakech,Marrakech-Safi,Mode,Jean,3,365.49,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0200643,2024-01-01,C31518,Tétouan,Tanger-Tétouan-Al Hoceïma,Électronique,Smartphone,1,2904.07,15,Paiement à la livraison,4.0,5.0,Livrée
+CMD0202064,2024-01-01,C01360,Témara,Rabat-Salé-Kénitra,Mode,Djellaba,3,668.96,10,Carte bancaire,1.0,4.0,Livrée
+CMD0202396,2024-01-01,C19669,Rabat,Rabat-Salé-Kénitra,Informatique,Souris,1,173.08,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0202815,2024-01-01,C00490,Casablanca,Casablanca-Settat,Maison,Service de vaisselle,5,290.8,0,Paiement à la livraison,4.0,3.0,Retournée
+CMD0203334,2024-01-01,C00303,Tétouan,Tanger-Tétouan-Al Hoceïma,Maison,Aspirateur,3,1252.62,20,Carte bancaire,6.0,3.0,Livrée
+CMD0203347,2024-01-01,C17493,Casablanca,Casablanca-Settat,Mode,T-shirt,1,189.76,5,Paiement à la livraison,,,Annulée
+CMD0203858,2024-01-01,C31234,Casablanca,Casablanca-Settat,Informatique,Disque externe,2,556.69,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0203940,2024-01-01,C00363,Tétouan,Tanger-Tétouan-Al Hoceïma,Électronique,Écouteurs,2,344.96,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0204934,2024-01-01,C36891,Rabat,Rabat-Salé-Kénitra,Mode,Jean,1,264.31,10,Paiement à la livraison,2.0,4.0,Livrée
+CMD0205059,2024-01-01,C25540,Rabat,Rabat-Salé-Kénitra,Sport,Ballon,1,96.59,0,Virement,1.0,5.0,Livrée
+CMD0205093,2024-01-01,C07666,Salé,Rabat-Salé-Kénitra,Sport,Vélo,1,2224.09,0,Carte bancaire,2.0,4.0,Livrée
+CMD0205221,2024-01-01,C27127,Kénitra,Rabat-Salé-Kénitra,Alimentation,Miel,1,174.18,0,Carte bancaire,2.0,5.0,Livrée
+CMD0205702,2024-01-01,C02443,Marrakech,Marrakech-Safi,Électronique,Chargeur,3,140.48,0,Carte bancaire,1.0,5.0,Livrée
+CMD0206276,2024-01-01,C34768,Agadir,Souss-Massa,Mode,Jean,1,296.07,15,Paiement à la livraison,4.0,4.0,Livrée
+CMD0206493,2024-01-01,C23950,Laâyoune,Laâyoune-Sakia El Hamra,Beauté,Shampoing,1,73.33,10,Carte bancaire,6.0,3.0,Livrée
+CMD0207119,2024-01-01,C26865,Meknès,Fès-Meknès,Fournitures,Cartable,1,249.66,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0207166,2024-01-01,C29561,Marrakech,Marrakech-Safi,Beauté,Huile d'argan,1,158.13,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0207512,2024-01-01,C11945,Marrakech,Marrakech-Safi,Mode,Djellaba,2,647.81,5,Carte bancaire,5.0,3.0,Livrée
+CMD0208273,2024-01-01,C25558,Casablanca,Casablanca-Settat,Maison,Aspirateur,1,1283.64,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0208381,2024-01-01,C00596,Rabat,Rabat-Salé-Kénitra,Électronique,Chargeur,3,141.32,15,Carte bancaire,2.0,5.0,Livrée
+CMD0209759,2024-01-01,C20314,Meknès,Fès-Meknès,Électronique,Smartphone,1,3163.68,0,Paiement à la livraison,4.0,3.0,Retournée
+CMD0209982,2024-01-01,C33599,Casablanca,Casablanca-Settat,Électronique,Smartwatch,1,904.04,5,Virement,2.0,4.0,Livrée
+CMD0210182,2024-01-01,C01103,Rabat,Rabat-Salé-Kénitra,Maison,Lampe,1,219.19,15,Portefeuille mobile,2.0,4.0,Livrée
+CMD0210753,2024-01-01,C12897,Marrakech,Marrakech-Safi,Alimentation,Miel,1,172.1,5,Virement,5.0,4.0,Livrée
+CMD0210825,2024-01-01,C32263,Fès,Fès-Meknès,Mode,T-shirt,1,137.14,0,Virement,8.0,3.0,Livrée
+CMD0211360,2024-01-01,C04470,Marrakech,Marrakech-Safi,Beauté,Parfum,1,622.76,20,Carte bancaire,6.0,3.0,Livrée
+CMD0211364,2024-01-01,C27806,Laâyoune,Laâyoune-Sakia El Hamra,Fournitures,Calculatrice,4,158.99,0,Carte bancaire,8.0,3.0,Livrée
+CMD0211552,2024-01-01,C19428,Meknès,Fès-Meknès,Sport,Haltères,1,254.51,0,Portefeuille mobile,4.0,4.0,Livrée
+CMD0211826,2024-01-01,C25196,Meknès,Fès-Meknès,Beauté,Crème,1,143.16,0,Carte bancaire,2.0,3.0,Livrée
+CMD0212390,2024-01-01,C28067,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,Jean,1,335.74,5,Paiement à la livraison,5.0,5.0,Livrée
+CMD0213082,2024-01-01,C05253,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,Baskets,1,654.94,0,Paiement à la livraison,,,Annulée
+CMD0214934,2024-01-01,C10803,Béni Mellal,Béni Mellal-Khénifra,Sport,Ballon,1,130.45,0,Virement,8.0,3.0,Livrée
+CMD0215354,2024-01-01,C31172,Kénitra,Rabat-Salé-Kénitra,Beauté,Huile d'argan,1,161.66,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0215359,2024-01-01,C36752,Tétouan,Tanger-Tétouan-Al Hoceïma,Sport,Ballon,1,104.04,10,Carte bancaire,5.0,4.0,Livrée
+CMD0215846,2024-01-01,C32535,Meknès,Fès-Meknès,Fournitures,Stylos,1,22.49,0,Carte bancaire,4.0,4.0,Livrée
+CMD0215975,2024-01-01,C06192,Béni Mellal,Béni Mellal-Khénifra,Beauté,Shampoing,1,68.76,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0216765,2024-01-01,C34938,Rabat,Rabat-Salé-Kénitra,Mode,Jean,2,344.6,0,Carte bancaire,1.0,4.0,Livrée
+CMD0217792,2024-01-01,C26927,Marrakech,Marrakech-Safi,Mode,Djellaba,2,677.53,0,Carte bancaire,4.0,3.0,Livrée
+CMD0218026,2024-01-01,C16315,Casablanca,Casablanca-Settat,Informatique,Clavier,1,249.9,10,Portefeuille mobile,5.0,4.0,Livrée
+CMD0218923,2024-01-01,C38402,Marrakech,Marrakech-Safi,Mode,Baskets,1,520.44,0,Carte bancaire,3.0,4.0,Livrée
+CMD0220551,2024-01-01,C04665,Marrakech,Marrakech-Safi,Alimentation,Dattes,2,61.79,20,Carte bancaire,4.0,3.0,Livrée
+CMD0220687,2024-01-01,C15929,Béni Mellal,Béni Mellal-Khénifra,Maison,Cafetière,2,390.71,0,Virement,4.0,4.0,Livrée
+CMD0220963,2024-01-01,C14846,Marrakech,Marrakech-Safi,Beauté,Parfum,1,639.44,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0222177,2024-01-01,C16356,Agadir,Souss-Massa,Informatique,Disque externe,1,651.07,10,Paiement à la livraison,5.0,3.0,Livrée
+CMD0222351,2024-01-01,C35388,Casablanca,Casablanca-Settat,Électronique,Smartphone,1,3076.86,15,Paiement à la livraison,5.0,4.0,Livrée
+CMD0222999,2024-01-01,C37174,Salé,Rabat-Salé-Kénitra,Alimentation,Miel,2,158.59,0,Carte bancaire,1.0,5.0,Livrée
+CMD0223102,2024-01-01,C01596,Témara,Rabat-Salé-Kénitra,Mode,Jean,2,408.39,0,Carte bancaire,4.0,4.0,Livrée
+CMD0223667,2024-01-01,C18342,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,2,112.78,10,Paiement à la livraison,2.0,5.0,Livrée
+CMD0223913,2024-01-01,C10289,,Rabat-Salé-Kénitra,Informatique,Clavier,1,317.94,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0224227,2024-01-01,C07367,Marrakech,Marrakech-Safi,Informatique,Disque externe,1,718.43,10,Carte bancaire,4.0,4.0,Livrée
+CMD0224590,2024-01-01,C17753,Fès,Fès-Meknès,Électronique,Smartwatch,1,950.11,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0224596,2024-01-01,C14128,Fès,Fès-Meknès,Sport,Ballon,2,129.03,15,Paiement à la livraison,5.0,3.0,Livrée
+CMD0225284,2024-01-01,C10732,Rabat,Rabat-Salé-Kénitra,Électronique,Smartphone,1,3203.84,0,Paiement à la livraison,2.0,3.0,Livrée
+CMD0225298,2024-01-01,C32838,Rabat,Rabat-Salé-Kénitra,Informatique,Clavier,1,239.72,0,Carte bancaire,1.0,2.0,Retournée
+CMD0225817,2024-01-01,C26950,Casablanca,Casablanca-Settat,Beauté,Shampoing,1,66.47,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0225818,2024-01-01,C30691,Casablanca,Casablanca-Settat,Mode,Djellaba,1,700.52,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0225872,2024-01-01,C13644,Rabat,Rabat-Salé-Kénitra,Mode,Djellaba,1,571.07,10,Paiement à la livraison,,,Annulée
+CMD0226350,2024-01-01,C26875,Fès,Fès-Meknès,Mode,Baskets,1,566.85,0,Paiement à la livraison,8.0,3.0,Livrée
+CMD0226853,2024-01-01,C18274,Rabat,Rabat-Salé-Kénitra,Électronique,Chargeur,2,129.38,0,Virement,1.0,4.0,Livrée
+CMD0226885,2024-01-01,C00718,Tétouan,Tanger-Tétouan-Al Hoceïma,Électronique,Écouteurs,1,287.25,15,Carte bancaire,5.0,4.0,Livrée
+CMD0226941,2024-01-01,C04739,Casablanca,Casablanca-Settat,Maison,Service de vaisselle,2,436.75,10,Virement,2.0,4.0,Livrée
+CMD0227362,2024-01-01,C01712,Casablanca,Casablanca-Settat,Sport,Ballon,2,119.42,15,Carte bancaire,2.0,4.0,Retournée
+CMD0227478,2024-01-01,C27365,Fès,Fès-Meknès,Sport,Haltères,1,282.4,20,Carte bancaire,6.0,4.0,Livrée
+CMD0227770,2024-01-01,C04000,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Smartwatch,1,903.09,15,Paiement à la livraison,2.0,5.0,Livrée
+CMD0228792,2024-01-01,C02194,Rabat,Rabat-Salé-Kénitra,Mode,Jean,1,361.86,0,Carte bancaire,4.0,5.0,Livrée
+CMD0229083,2024-01-01,C15113,Marrakech,Marrakech-Safi,Fournitures,Calculatrice,2,133.9,30,Virement,2.0,5.0,Livrée
+CMD0229206,2024-01-01,C18334,Béni Mellal,Béni Mellal-Khénifra,Alimentation,Miel,3,165.05,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0229283,2024-01-01,C39706,Rabat,Rabat-Salé-Kénitra,Beauté,Parfum,1,620.46,30,Paiement à la livraison,3.0,4.0,Livrée
+CMD0229301,2024-01-01,C09581,Oujda,Oriental,Informatique,Clavier,3,267.41,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0229641,2024-01-01,C05286,Kénitra,Rabat-Salé-Kénitra,Électronique,Smartphone,1,2882.23,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0229669,2024-01-01,C17678,Casablanca,Casablanca-Settat,Fournitures,Cahiers,1,28.41,15,Portefeuille mobile,1.0,5.0,Livrée
+CMD0230629,2024-01-01,C19586,Oujda,Oriental,Mode,Djellaba,2,732.82,10,Carte bancaire,,,Annulée
+CMD0232497,2024-01-01,C37235,Rabat,Rabat-Salé-Kénitra,Mode,Djellaba,1,660.96,0,Paiement à la livraison,2.0,3.0,Livrée
+CMD0232756,2024-01-01,C17896,Rabat,Rabat-Salé-Kénitra,Mode,T-shirt,1,134.99,0,Virement,3.0,,Livrée
+CMD0233267,2024-01-01,C37208,Casablanca,Casablanca-Settat,Informatique,Disque externe,1,765.33,30,Paiement à la livraison,2.0,4.0,Livrée
+CMD0233650,2024-01-01,C14943,Casablanca,Casablanca-Settat,Mode,Djellaba,1,729.39,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0233931,2024-01-01,C11025,Casablanca,Casablanca-Settat,Maison,Aspirateur,2,956.51,0,Carte bancaire,2.0,4.0,Livrée
+CMD0233963,2024-01-01,C20425,Casablanca,Casablanca-Settat,Informatique,Souris,1,133.32,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0234470,2024-01-01,C17751,Agadir,Souss-Massa,Informatique,Clavier,1,226.39,0,Paiement à la livraison,,,Annulée
+CMD0234808,2024-01-01,C36945,Agadir,Souss-Massa,Électronique,Smartphone,2,3160.49,0,Paiement à la livraison,5.0,3.0,Livrée
+CMD0234847,2024-01-01,C25824,Agadir,Souss-Massa,Mode,Djellaba,1,638.63,0,Carte bancaire,4.0,3.0,Livrée
+CMD0234990,2024-01-01,C26512,Kénitra,Rabat-Salé-Kénitra,Beauté,Parfum,1,631.7,10,Carte bancaire,1.0,5.0,Livrée
+CMD0235230,2024-01-01,C02148,Rabat,Rabat-Salé-Kénitra,Électronique,Smartphone,1,2258.36,10,Carte bancaire,3.0,2.0,Livrée
+CMD0235852,2024-01-01,C28874,Tanger,Tanger-Tétouan-Al Hoceïma,Fournitures,Cartable,1,219.76,0,Carte bancaire,2.0,4.0,Livrée
+CMD0236418,2024-01-01,C00220,Salé,Rabat-Salé-Kénitra,Alimentation,Thé,1,52.48,0,Carte bancaire,3.0,4.0,Livrée
+CMD0237268,2024-01-01,C08923,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,3,97.39,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0238224,2024-01-01,C25861,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Smartwatch,1,856.59,0,Virement,,,Annulée
+CMD0238523,2024-01-01,C08530,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,1,99.96,0,Paiement à la livraison,6.0,3.0,Livrée
+CMD0239344,2024-01-01,C30907,Marrakech,Marrakech-Safi,Beauté,Shampoing,3,61.94,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0239580,2024-01-01,C01292,Béni Mellal,Béni Mellal-Khénifra,Informatique,Clavier,2,219.3,0,Virement,,,Annulée
+CMD0239590,2024-01-01,C06857,Agadir,Souss-Massa,Électronique,Chargeur,1,126.52,0,Carte bancaire,5.0,4.0,Livrée
+CMD0240056,2024-01-01,C30366,Rabat,Rabat-Salé-Kénitra,Mode,Jean,1,311.03,0,Virement,3.0,4.0,Livrée
+CMD0240133,2024-01-01,C14413,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,Jean,1,320.22,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0240367,2024-01-01,C22031,Agadir,Souss-Massa,Mode,T-shirt,1,157.85,0,Carte bancaire,5.0,3.0,Livrée
+CMD0241044,2024-01-01,C28694,Casablanca,Casablanca-Settat,Beauté,Parfum,1,514.35,0,Portefeuille mobile,4.0,3.0,Livrée
+CMD0241215,2024-01-01,C13996,Rabat,Rabat-Salé-Kénitra,Maison,Aspirateur,3,1213.18,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0242886,2024-01-01,C05833,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Haltères,2,237.61,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0243045,2024-01-01,C00267,Béni Mellal,Béni Mellal-Khénifra,Mode,T-shirt,1,142.59,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0243266,2024-01-01,C23247,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Huile d'argan,1,209.48,0,Carte bancaire,7.0,2.0,Livrée
+CMD0244750,2024-01-01,C14058,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Crème,2,166.57,0,Paiement à la livraison,7.0,4.0,Livrée
+CMD0245132,2024-01-01,C34100,Salé,Rabat-Salé-Kénitra,Mode,Jean,2,344.04,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0245350,2024-01-01,C17462,Rabat,Rabat-Salé-Kénitra,Alimentation,Huile d'olive,1,104.72,5,Paiement à la livraison,5.0,3.0,Livrée
+CMD0245401,2024-01-01,C35459,Agadir,Souss-Massa,Mode,T-shirt,2,162.92,10,Paiement à la livraison,2.0,4.0,Livrée
+CMD0246301,2024-01-01,C01226,Casablanca,Casablanca-Settat,Sport,Haltères,1,231.46,10,Carte bancaire,2.0,4.0,Livrée
+CMD0247306,2024-01-01,C22118,Rabat,Rabat-Salé-Kénitra,Alimentation,Thé,1,52.09,0,Virement,4.0,4.0,Livrée
+CMD0248844,2024-01-01,C17859,Marrakech,Marrakech-Safi,Informatique,Ordinateur portable,1,6659.35,10,Paiement à la livraison,2.0,5.0,Livrée
+CMD0249126,2024-01-01,C39292,Béni Mellal,Béni Mellal-Khénifra,Maison,Cafetière,1,298.74,0,Carte bancaire,5.0,5.0,Livrée
+CMD0249383,2024-01-01,C38538,Tanger,Tanger-Tétouan-Al Hoceïma,Informatique,Souris,3,185.36,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0249879,2024-01-01,C22779,Casablanca,Casablanca-Settat,Alimentation,Miel,2,140.47,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0000811,2024-01-02,C21072,Casablanca,Casablanca-Settat,Électronique,Smartwatch,1,997.01,15,Paiement à la livraison,1.0,5.0,Livrée
+CMD0000998,2024-01-02,C12155,Casablanca,Casablanca-Settat,Maison,Lampe,6,194.99,10,Paiement à la livraison,2.0,4.0,Livrée
+CMD0002585,2024-01-02,C28748,Fès,Fès-Meknès,Mode,Djellaba,3,756.48,0,Portefeuille mobile,3.0,3.0,Livrée
+CMD0002731,2024-01-02,C14364,Kénitra,Rabat-Salé-Kénitra,Électronique,Smartphone,2,3328.36,10,Paiement à la livraison,4.0,3.0,Livrée
+CMD0003207,2024-01-02,C20255,Kénitra,Rabat-Salé-Kénitra,Mode,Jean,1,368.11,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0003492,2024-01-02,C30943,Rabat,Rabat-Salé-Kénitra,Électronique,Smartphone,1,2768.37,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0003606,2024-01-02,C35533,Kénitra,Rabat-Salé-Kénitra,Maison,Cafetière,1,381.13,0,Paiement à la livraison,2.0,3.0,Livrée
+CMD0004315,2024-01-02,C00070,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Haltères,2,263.73,30,Paiement à la livraison,5.0,3.0,Livrée
+CMD0004419,2024-01-02,C06887,Rabat,Rabat-Salé-Kénitra,Électronique,Smartwatch,1,1105.25,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0005156,2024-01-02,C27338,Béni Mellal,Béni Mellal-Khénifra,Électronique,Smartwatch,1,1025.63,15,Virement,4.0,5.0,Livrée
+CMD0005183,2024-01-02,C07672,Salé,Rabat-Salé-Kénitra,Sport,Tapis de yoga,2,165.63,0,Portefeuille mobile,5.0,4.0,Livrée
+CMD0006159,2024-01-02,C09685,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,1,128.83,10,Paiement à la livraison,2.0,5.0,Livrée
+CMD0006403,2024-01-02,C09169,Rabat,Rabat-Salé-Kénitra,Beauté,Huile d'argan,2,152.06,0,Carte bancaire,2.0,4.0,Livrée
+CMD0006587,2024-01-02,C32324,Salé,Rabat-Salé-Kénitra,Maison,Aspirateur,4,1180.96,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0006623,2024-01-02,C32536,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Smartwatch,4,889.8,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0007466,2024-01-02,C27711,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,Djellaba,2,676.3,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0007636,2024-01-02,C39351,Béni Mellal,Béni Mellal-Khénifra,Maison,Cafetière,1,481.23,10,Paiement à la livraison,5.0,2.0,Livrée
+CMD0007766,2024-01-02,C28248,Salé,Rabat-Salé-Kénitra,Électronique,Smartphone,1,3249.38,0,Carte bancaire,2.0,4.0,Livrée
+CMD0008015,2024-01-02,C25641,Meknès,Fès-Meknès,Fournitures,Calculatrice,1,124.62,0,Carte bancaire,5.0,3.0,Livrée
+CMD0008299,2024-01-02,C37780,Casablanca,Casablanca-Settat,Électronique,Chargeur,2,160.64,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0008715,2024-01-02,C14100,Tanger,Tanger-Tétouan-Al Hoceïma,Informatique,Disque externe,2,662.79,0,Carte bancaire,6.0,4.0,Retournée
+CMD0008959,2024-01-02,C13266,Marrakech,Marrakech-Safi,Alimentation,Miel,1,149.85,0,Portefeuille mobile,4.0,3.0,Livrée
+CMD0010213,2024-01-02,C08389,Oujda,Oriental,Mode,Jean,1,324.66,0,Paiement à la livraison,1.0,3.0,Livrée
+CMD0010242,2024-01-02,C14287,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Lampe,2,239.35,0,Paiement à la livraison,6.0,4.0,Livrée
+CMD0010326,2024-01-02,C38522,Casablanca,Casablanca-Settat,Informatique,Clavier,4,241.2,15,Paiement à la livraison,2.0,5.0,Livrée
+CMD0010431,2024-01-02,C39124,Tétouan,Tanger-Tétouan-Al Hoceïma,Fournitures,Stylos,2,21.45,0,Carte bancaire,2.0,3.0,Livrée
+CMD0011508,2024-01-02,C12032,Casablanca,Casablanca-Settat,Fournitures,Calculatrice,1,120.13,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0011610,2024-01-02,C32131,Rabat,Rabat-Salé-Kénitra,Mode,Djellaba,1,637.84,10,Paiement à la livraison,6.0,4.0,Livrée
+CMD0011874,2024-01-02,C39353,Casablanca,Casablanca-Settat,Fournitures,Calculatrice,1,116.87,20,Carte bancaire,3.0,3.0,Livrée
+CMD0012418,2024-01-02,C25541,Agadir,Souss-Massa,Beauté,Crème,3,129.63,0,Paiement à la livraison,3.0,3.0,Livrée
+CMD0012794,2024-01-02,C23010,Casablanca,Casablanca-Settat,Mode,Baskets,2,623.47,10,Virement,1.0,5.0,Livrée
+CMD0013066,2024-01-02,C18260,Marrakech,Marrakech-Safi,Mode,Jean,2,358.31,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0013282,2024-01-02,C39421,Salé,Rabat-Salé-Kénitra,Alimentation,Huile d'olive,1,90.27,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0013691,2024-01-02,C21528,Agadir,Souss-Massa,Mode,Jean,1,334.87,0,Carte bancaire,5.0,3.0,Livrée
+CMD0014257,2024-01-02,C19015,Casablanca,Casablanca-Settat,Mode,Baskets,1,488.0,5,Carte bancaire,4.0,3.0,Livrée
+CMD0014868,2024-01-02,C21993,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,1,93.19,0,Carte bancaire,2.0,3.0,Livrée
+CMD0015333,2024-01-02,C07899,Casablanca,Casablanca-Settat,Sport,Ballon,1,127.52,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0015570,2024-01-02,C39828,Salé,Rabat-Salé-Kénitra,Mode,T-shirt,1,172.93,10,Paiement à la livraison,6.0,3.0,Livrée
+CMD0015592,2024-01-02,C34754,Casablanca,Casablanca-Settat,Électronique,Smartphone,3,3345.62,15,Paiement à la livraison,2.0,3.0,Livrée
+CMD0015644,2024-01-02,C36374,Béni Mellal,Béni Mellal-Khénifra,Beauté,Huile d'argan,1,169.37,0,Paiement à la livraison,9.0,2.0,Livrée
+CMD0015772,2024-01-02,C26004,Tétouan,Tanger-Tétouan-Al Hoceïma,Informatique,Souris,1,143.61,20,Paiement à la livraison,5.0,4.0,Livrée
+CMD0015936,2024-01-02,C34777,Témara,Rabat-Salé-Kénitra,Sport,Vélo,2,2480.06,0,Virement,5.0,5.0,Livrée
+CMD0016017,2024-01-02,C04018,Marrakech,Marrakech-Safi,Sport,Vélo,1,2687.2,10,Carte bancaire,4.0,4.0,Livrée
+CMD0016783,2024-01-02,C09727,Casablanca,Casablanca-Settat,Électronique,Smartwatch,2,982.68,0,Carte bancaire,3.0,4.0,Livrée
+CMD0017108,2024-01-02,C12741,Casablanca,Casablanca-Settat,Informatique,Disque externe,2,673.31,20,Carte bancaire,1.0,4.0,Livrée
+CMD0017267,2024-01-02,C11733,Laâyoune,Laâyoune-Sakia El Hamra,Maison,Aspirateur,2,1300.78,0,Carte bancaire,1.0,4.0,Livrée
+CMD0017559,2024-01-02,C10417,Rabat,Rabat-Salé-Kénitra,Mode,Djellaba,3,785.92,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0017884,2024-01-02,C21739,Tanger,Tanger-Tétouan-Al Hoceïma,Fournitures,Cahiers,1,21.72,15,Carte bancaire,6.0,3.0,Livrée
+CMD0017991,2024-01-02,C25475,Salé,Rabat-Salé-Kénitra,Mode,Jean,1,458.49,0,Carte bancaire,1.0,5.0,Livrée
+CMD0018356,2024-01-02,C16603,Rabat,Rabat-Salé-Kénitra,Beauté,Shampoing,2,66.32,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0019076,2024-01-02,C35001,Salé,Rabat-Salé-Kénitra,Mode,Djellaba,6,739.94,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0019207,2024-01-02,C20564,Meknès,Fès-Meknès,Maison,Cafetière,2,459.14,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0019650,2024-01-02,C07474,Rabat,Rabat-Salé-Kénitra,Mode,T-shirt,1,128.26,0,Paiement à la livraison,3.0,3.0,Livrée
+CMD0019968,2024-01-02,C17798,Béni Mellal,Béni Mellal-Khénifra,Sport,Ballon,1,121.72,20,Paiement à la livraison,4.0,4.0,Livrée
+CMD0020063,2024-01-02,C32482,Meknès,Fès-Meknès,Mode,Baskets,1,523.89,30,Carte bancaire,2.0,4.0,Livrée
+CMD0020273,2024-01-02,C05696,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,T-shirt,1,141.89,0,Carte bancaire,4.0,5.0,Livrée
+CMD0020528,2024-01-02,C32188,Tétouan,Tanger-Tétouan-Al Hoceïma,Alimentation,Huile d'olive,2,107.91,5,Paiement à la livraison,4.0,3.0,Livrée
+CMD0022453,2024-01-02,C14080,Rabat,Rabat-Salé-Kénitra,Alimentation,Huile d'olive,1,93.41,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0022492,2024-01-02,C29895,Tanger,Tanger-Tétouan-Al Hoceïma,Alimentation,Dattes,1,76.41,5,Paiement à la livraison,5.0,3.0,Livrée
+CMD0022579,2024-01-02,C28363,Casablanca,Casablanca-Settat,Mode,T-shirt,1,151.66,0,Carte bancaire,1.0,5.0,Livrée
+CMD0022626,2024-01-02,C24256,Salé,Rabat-Salé-Kénitra,Électronique,Écouteurs,1,345.92,20,Paiement à la livraison,2.0,3.0,Livrée
+CMD0023567,2024-01-02,C28038,Salé,Rabat-Salé-Kénitra,Électronique,Smartphone,3,3156.54,0,Carte bancaire,2.0,3.0,Livrée
+CMD0023792,2024-01-02,C15177,Rabat,Rabat-Salé-Kénitra,Mode,Jean,1,310.34,0,Paiement à la livraison,3.0,2.0,Livrée
+CMD0024805,2024-01-02,C04215,Casablanca,Casablanca-Settat,Mode,Djellaba,1,659.02,10,Paiement à la livraison,2.0,4.0,Retournée
+CMD0024944,2024-01-02,C29788,Casablanca,Casablanca-Settat,Électronique,Smartwatch,1,1007.59,10,Carte bancaire,3.0,3.0,Livrée
+CMD0025040,2024-01-02,C15296,Rabat,Rabat-Salé-Kénitra,Alimentation,Dattes,2,64.64,10,Carte bancaire,3.0,3.0,Livrée
+CMD0025587,2024-01-02,C26785,Casablanca,Casablanca-Settat,Fournitures,Stylos,2,24.72,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0025621,2024-01-02,C26862,Laâyoune,Laâyoune-Sakia El Hamra,Électronique,Chargeur,2,115.42,0,Paiement à la livraison,6.0,3.0,Livrée
+CMD0026372,2024-01-02,C36366,Casablanca,Casablanca-Settat,Fournitures,Calculatrice,1,102.95,10,Carte bancaire,5.0,4.0,Livrée
+CMD0026803,2024-01-02,C27807,Casablanca,Casablanca-Settat,Maison,Service de vaisselle,1,352.32,5,Carte bancaire,3.0,5.0,Livrée
+CMD0027551,2024-01-02,C25015,Rabat,Rabat-Salé-Kénitra,Alimentation,Thé,1,56.98,0,Carte bancaire,2.0,4.0,Livrée
+CMD0028309,2024-01-02,C36432,Marrakech,Marrakech-Safi,Alimentation,Huile d'olive,1,130.69,5,Paiement à la livraison,4.0,3.0,Livrée
+CMD0028898,2024-01-02,C38864,Fès,Fès-Meknès,Mode,Jean,1,330.91,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0028959,2024-01-02,C20755,Rabat,Rabat-Salé-Kénitra,Alimentation,Miel,2,154.01,20,Carte bancaire,4.0,3.0,Livrée
+CMD0029622,2024-01-02,C02419,Rabat,Rabat-Salé-Kénitra,Électronique,Smartwatch,1,690.02,0,Carte bancaire,1.0,5.0,Livrée
+CMD0029694,2024-01-02,C35750,Casablanca,Casablanca-Settat,Électronique,Écouteurs,1,287.33,0,Portefeuille mobile,3.0,,Livrée
+CMD0030116,2024-01-02,C37175,Agadir,Souss-Massa,Fournitures,Calculatrice,2,103.27,20,Paiement à la livraison,9.0,4.0,Livrée
+CMD0030645,2024-01-02,C16594,Casablanca,Casablanca-Settat,Mode,Baskets,2,607.43,0,Paiement à la livraison,3.0,4.0,Retournée
+CMD0030906,2024-01-02,C09671,Salé,Rabat-Salé-Kénitra,Mode,Baskets,1,558.75,10,Paiement à la livraison,2.0,5.0,Livrée
+CMD0031416,2024-01-02,C02860,Agadir,Souss-Massa,Maison,Aspirateur,1,1266.85,5,Paiement à la livraison,3.0,4.0,Livrée
+CMD0031729,2024-01-02,C16609,Salé,Rabat-Salé-Kénitra,Informatique,Disque externe,1,782.42,20,Paiement à la livraison,3.0,5.0,Livrée
+CMD0031735,2024-01-02,C11709,Meknès,Fès-Meknès,Électronique,Chargeur,3,137.99,15,Carte bancaire,2.0,3.0,Livrée
+CMD0032345,2024-01-02,C27093,Casablanca,Casablanca-Settat,Fournitures,Cahiers,1,25.68,0,Carte bancaire,4.0,3.0,Livrée
+CMD0032376,2024-01-02,C27146,Salé,Rabat-Salé-Kénitra,Maison,Service de vaisselle,1,312.49,0,Carte bancaire,5.0,4.0,Livrée
+CMD0033054,2024-01-02,C37772,Agadir,Souss-Massa,Électronique,Smartphone,1,2569.12,10,Carte bancaire,4.0,5.0,Livrée
+CMD0033562,2024-01-02,C23010,Casablanca,Casablanca-Settat,Beauté,Crème,2,141.72,5,Paiement à la livraison,5.0,1.0,Livrée
+CMD0034107,2024-01-02,C19622,Casablanca,Casablanca-Settat,Informatique,Souris,1,179.89,0,Paiement à la livraison,1.0,3.0,Livrée
+CMD0034173,2024-01-02,C00616,Casablanca,Casablanca-Settat,Maison,Aspirateur,1,1104.72,0,Carte bancaire,9.0,3.0,Livrée
+CMD0035169,2024-01-02,C38071,Rabat,Rabat-Salé-Kénitra,Mode,T-shirt,1,131.64,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0035220,2024-01-02,C11577,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,1,106.8,15,Portefeuille mobile,4.0,4.0,Livrée
+CMD0035947,2024-01-02,C29552,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,1,131.17,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0036328,2024-01-02,C37461,Casablanca,Casablanca-Settat,Électronique,Écouteurs,2,346.36,10,Paiement à la livraison,2.0,3.0,Livrée
+CMD0037050,2024-01-02,C09264,Salé,Rabat-Salé-Kénitra,Fournitures,Calculatrice,1,110.72,0,Carte bancaire,1.0,5.0,Livrée
+CMD0037466,2024-01-02,C25257,Rabat,Rabat-Salé-Kénitra,Informatique,Souris,1,195.08,0,Virement,2.0,4.0,Livrée
+CMD0037968,2024-01-02,C16521,Agadir,Souss-Massa,Mode,Djellaba,1,698.28,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0038024,2024-01-02,C17025,Tanger,Tanger-Tétouan-Al Hoceïma,Fournitures,Cartable,1,190.95,0,Carte bancaire,5.0,4.0,Livrée
+CMD0038352,2024-01-02,C11104,Fès,Fès-Meknès,Mode,Jean,1,372.85,0,Paiement à la livraison,3.0,5.0,Retournée
+CMD0038365,2024-01-02,C15910,Rabat,Rabat-Salé-Kénitra,Mode,Djellaba,1,780.67,0,Virement,2.0,3.0,Livrée
+CMD0038582,2024-01-02,C12442,Oujda,Oriental,Alimentation,Miel,2,161.02,0,Paiement à la livraison,5.0,5.0,Livrée
+CMD0039433,2024-01-02,C16724,Témara,Rabat-Salé-Kénitra,Électronique,Chargeur,2,117.43,0,Carte bancaire,2.0,4.0,Livrée
+CMD0040145,2024-01-02,C38182,Casablanca,Casablanca-Settat,Beauté,Crème,1,185.67,0,Carte bancaire,1.0,5.0,Livrée
+CMD0041005,2024-01-02,C29834,Rabat,Rabat-Salé-Kénitra,Électronique,Smartwatch,1,953.93,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0041083,2024-01-02,C37005,Marrakech,Marrakech-Safi,Sport,Ballon,1,117.85,0,Carte bancaire,4.0,3.0,Livrée
+CMD0041160,2024-01-02,C08727,Meknès,Fès-Meknès,Électronique,Smartwatch,2,786.28,15,Paiement à la livraison,4.0,4.0,Livrée
+CMD0041194,2024-01-02,C25438,Agadir,Souss-Massa,Sport,Ballon,1,134.55,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0041237,2024-01-02,C23601,Casablanca,Casablanca-Settat,Maison,Service de vaisselle,3,331.24,10,Carte bancaire,4.0,5.0,Livrée
+CMD0041341,2024-01-02,C04646,Kénitra,Rabat-Salé-Kénitra,Alimentation,Miel,1,201.63,0,Carte bancaire,,,Annulée
+CMD0042461,2024-01-02,C22453,Tétouan,Tanger-Tétouan-Al Hoceïma,Électronique,Chargeur,2,127.44,5,Carte bancaire,6.0,3.0,Livrée
+CMD0042747,2024-01-02,C20370,Tétouan,Tanger-Tétouan-Al Hoceïma,Maison,Service de vaisselle,2,343.65,0,Carte bancaire,5.0,5.0,Livrée
+CMD0043229,2024-01-02,C33235,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,1,96.3,20,Paiement à la livraison,2.0,4.0,Livrée
+CMD0043301,2024-01-02,C15837,Laâyoune,Laâyoune-Sakia El Hamra,Maison,Cafetière,3,446.1,15,Carte bancaire,2.0,3.0,Livrée
+CMD0043395,2024-01-02,C29149,Béni Mellal,Béni Mellal-Khénifra,Mode,Baskets,1,554.88,0,Portefeuille mobile,4.0,5.0,Livrée
+CMD0043672,2024-01-02,C03064,Témara,Rabat-Salé-Kénitra,Maison,Cafetière,1,381.62,0,Carte bancaire,2.0,5.0,Livrée
+CMD0044131,2024-01-02,C36054,Témara,Rabat-Salé-Kénitra,Alimentation,Miel,1,129.66,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0045036,2024-01-02,C34894,Béni Mellal,Béni Mellal-Khénifra,Mode,Baskets,1,504.82,5,Paiement à la livraison,5.0,4.0,Livrée
+CMD0045075,2024-01-02,C04450,Témara,Rabat-Salé-Kénitra,Alimentation,Miel,2,120.5,10,Carte bancaire,1.0,,Livrée
+CMD0045369,2024-01-02,C18484,Marrakech,Marrakech-Safi,Électronique,Smartwatch,1,723.87,5,Carte bancaire,4.0,4.0,Livrée
+CMD0045750,2024-01-02,C04956,Agadir,Souss-Massa,Informatique,Disque externe,1,840.02,10,Carte bancaire,4.0,3.0,Retournée
+CMD0046049,2024-01-02,C04382,Rabat,Rabat-Salé-Kénitra,Sport,Haltères,3,304.62,30,Carte bancaire,3.0,5.0,Livrée
+CMD0046356,2024-01-02,C01881,Casablanca,Casablanca-Settat,Fournitures,Calculatrice,1,135.01,15,Paiement à la livraison,2.0,3.0,Livrée
+CMD0046357,2024-01-02,C02787,Oujda,Oriental,Électronique,Chargeur,2,118.6,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0046982,2024-01-02,C35689,,Tanger-Tétouan-Al Hoceïma,Mode,T-shirt,2,222.11,5,Paiement à la livraison,4.0,5.0,Livrée
+CMD0047456,2024-01-02,C38922,Béni Mellal,Béni Mellal-Khénifra,Maison,Lampe,1,199.42,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0047580,2024-01-02,C00429,Salé,Rabat-Salé-Kénitra,Alimentation,Thé,1,49.55,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0048802,2024-01-02,C03011,Casablanca,Casablanca-Settat,Sport,Haltères,1,268.2,0,Carte bancaire,3.0,3.0,Retournée
+CMD0048991,2024-01-02,C38383,Casablanca,Casablanca-Settat,Électronique,Écouteurs,1,453.5,15,Paiement à la livraison,2.0,5.0,Livrée
+CMD0049711,2024-01-02,C04426,Meknès,Fès-Meknès,Beauté,Crème,1,141.53,0,Carte bancaire,2.0,4.0,Livrée
+CMD0050026,2024-01-02,C24450,Salé,Rabat-Salé-Kénitra,Alimentation,Miel,1,164.43,5,Carte bancaire,3.0,5.0,Livrée
+CMD0050817,2024-01-02,C11213,Kénitra,Rabat-Salé-Kénitra,Beauté,Parfum,2,519.9,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0051599,2024-01-02,C39702,Casablanca,Casablanca-Settat,Informatique,Clavier,1,395.46,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0051707,2024-01-02,C35595,Oujda,Oriental,Alimentation,Miel,1,158.43,20,Carte bancaire,6.0,5.0,Livrée
+CMD0053470,2024-01-02,C06381,Oujda,Oriental,Électronique,Smartwatch,1,879.35,0,Portefeuille mobile,3.0,4.0,Retournée
+CMD0054484,2024-01-02,C39830,Marrakech,Marrakech-Safi,Beauté,Parfum,1,493.82,10,Portefeuille mobile,12.0,2.0,Livrée
+CMD0055055,2024-01-02,C35664,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Huile d'argan,1,178.41,10,Paiement à la livraison,4.0,3.0,Livrée
+CMD0055201,2024-01-02,C26865,Agadir,Souss-Massa,Informatique,Disque externe,2,751.31,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0055495,2024-01-02,C08541,Casablanca,Casablanca-Settat,Électronique,Chargeur,1,96.19,0,Carte bancaire,4.0,3.0,Livrée
+CMD0055786,2024-01-02,C04298,Témara,Rabat-Salé-Kénitra,Beauté,Huile d'argan,1,157.36,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0056144,2024-01-02,C21046,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Chargeur,1,129.78,0,Carte bancaire,,,Annulée
+CMD0056426,2024-01-02,C06635,Oujda,Oriental,Mode,Baskets,1,546.61,10,Carte bancaire,6.0,4.0,Livrée
+CMD0056891,2024-01-02,C26130,Rabat,Rabat-Salé-Kénitra,Mode,Baskets,6,402.23,10,Paiement à la livraison,,,Annulée
+CMD0057985,2024-01-02,C31383,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Service de vaisselle,2,401.69,0,Paiement à la livraison,,,Annulée
+CMD0058423,2024-01-02,C39025,Laâyoune,Laâyoune-Sakia El Hamra,Mode,Baskets,1,541.45,5,Paiement à la livraison,3.0,4.0,Livrée
+CMD0059332,2024-01-02,C11895,Fès,Fès-Meknès,Informatique,Clavier,1,307.32,5,Carte bancaire,4.0,3.0,Livrée
+CMD0059332,2024-01-02,C11895,Fès,Fès-Meknès,Informatique,Clavier,1,307.32,5,Carte bancaire,4.0,3.0,Livrée
+CMD0059638,2024-01-02,C16419,Agadir,Souss-Massa,Mode,Djellaba,1,642.17,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0059675,2024-01-02,C32728,Casablanca,Casablanca-Settat,Fournitures,Cahiers,1,28.56,10,Paiement à la livraison,3.0,3.0,Livrée
+CMD0059808,2024-01-02,C21193,Marrakech,Marrakech-Safi,Alimentation,Huile d'olive,1,106.43,0,Portefeuille mobile,4.0,4.0,Livrée
+CMD0059810,2024-01-02,C28010,Casablanca,Casablanca-Settat,Informatique,Souris,2,161.08,10,Carte bancaire,4.0,4.0,Livrée
+CMD0060383,2024-01-02,C36136,Agadir,Souss-Massa,Électronique,Chargeur,1,139.71,0,Carte bancaire,5.0,2.0,Livrée
+CMD0060640,2024-01-02,C14334,Témara,Rabat-Salé-Kénitra,Alimentation,Huile d'olive,3,100.44,0,Paiement à la livraison,,,Annulée
+CMD0060741,2024-01-02,C12711,Casablanca,Casablanca-Settat,Beauté,Parfum,1,603.24,5,Paiement à la livraison,3.0,4.0,Livrée
+CMD0061237,2024-01-02,C06458,Rabat,Rabat-Salé-Kénitra,Informatique,Ordinateur portable,2,7042.48,10,Paiement à la livraison,2.0,4.0,Livrée
+CMD0061700,2024-01-02,C13817,Rabat,Rabat-Salé-Kénitra,Alimentation,Thé,1,45.39,15,Paiement à la livraison,2.0,5.0,Livrée
+CMD0062181,2024-01-02,C04941,Marrakech,Marrakech-Safi,Mode,T-shirt,1,154.6,5,Paiement à la livraison,2.0,4.0,Livrée
+CMD0062616,2024-01-02,C12587,Casablanca,Casablanca-Settat,Alimentation,Thé,1,42.76,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0062993,2024-01-02,C16848,Béni Mellal,Béni Mellal-Khénifra,Fournitures,Cahiers,3,31.05,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0063741,2024-01-02,C04037,Rabat,Rabat-Salé-Kénitra,Mode,Djellaba,2,873.57,5,Paiement à la livraison,2.0,2.0,Livrée
+CMD0063878,2024-01-02,C18045,Casablanca,Casablanca-Settat,Sport,Tapis de yoga,2,157.03,15,Paiement à la livraison,4.0,5.0,Livrée
+CMD0064000,2024-01-02,C09159,Agadir,Souss-Massa,Informatique,Disque externe,2,831.82,10,Paiement à la livraison,7.0,3.0,Livrée
+CMD0064482,2024-01-02,C36986,Marrakech,Marrakech-Safi,Maison,Lampe,1,195.48,5,Carte bancaire,4.0,4.0,Livrée
+CMD0064907,2024-01-02,C18728,Meknès,Fès-Meknès,Informatique,Souris,2,157.91,0,Carte bancaire,3.0,4.0,Livrée
+CMD0065815,2024-01-02,C38860,Rabat,Rabat-Salé-Kénitra,Alimentation,Dattes,1,65.54,0,Carte bancaire,2.0,5.0,Livrée
+CMD0066105,2024-01-02,C05447,Rabat,Rabat-Salé-Kénitra,Sport,Ballon,1,102.17,20,Carte bancaire,1.0,5.0,Livrée
+CMD0066970,2024-01-02,C08660,Témara,Rabat-Salé-Kénitra,Électronique,Écouteurs,1,332.79,15,Carte bancaire,3.0,4.0,Livrée
+CMD0067796,2024-01-02,C17056,Tétouan,Tanger-Tétouan-Al Hoceïma,Électronique,Smartphone,2,3187.53,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0067964,2024-01-02,C01535,Laâyoune,Laâyoune-Sakia El Hamra,Beauté,Huile d'argan,3,175.4,5,Paiement à la livraison,3.0,4.0,Livrée
+CMD0068125,2024-01-02,C13230,Rabat,Rabat-Salé-Kénitra,Mode,T-shirt,1,182.46,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0068136,2024-01-02,C16963,Fès,Fès-Meknès,Mode,Baskets,1,508.28,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0068627,2024-01-02,C12852,Meknès,Fès-Meknès,Maison,Cafetière,1,405.06,0,Carte bancaire,2.0,4.0,Livrée
+CMD0069045,2024-01-02,C04879,Rabat,Rabat-Salé-Kénitra,Alimentation,Dattes,2,66.03,10,Paiement à la livraison,2.0,4.0,Livrée
+CMD0069422,2024-01-02,C24080,Agadir,Souss-Massa,Beauté,Crème,2,164.24,10,Virement,2.0,5.0,Livrée
+CMD0070212,2024-01-02,C00265,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Tapis de yoga,1,139.82,10,Paiement à la livraison,5.0,3.0,Livrée
+CMD0070335,2024-01-02,C05949,Béni Mellal,Béni Mellal-Khénifra,Maison,Service de vaisselle,1,320.91,5,Paiement à la livraison,3.0,4.0,Retournée
+CMD0070693,2024-01-02,C18370,Agadir,Souss-Massa,Sport,Vélo,1,2008.14,10,Paiement à la livraison,5.0,4.0,Livrée
+CMD0071093,2024-01-02,C26696,Tanger,Tanger-Tétouan-Al Hoceïma,Fournitures,Cartable,1,204.98,0,Carte bancaire,3.0,4.0,Livrée
+CMD0072446,2024-01-02,C09232,Fès,Fès-Meknès,Alimentation,Dattes,2,72.34,10,Carte bancaire,3.0,4.0,Livrée
+CMD0072526,2024-01-02,C03145,Fès,Fès-Meknès,Sport,Tapis de yoga,1,133.08,20,Carte bancaire,5.0,4.0,Livrée
+CMD0072806,2024-01-02,C09421,Agadir,Souss-Massa,Alimentation,Huile d'olive,1,94.9,0,Carte bancaire,1.0,4.0,Retournée
+CMD0073290,2024-01-02,C32890,Kénitra,Rabat-Salé-Kénitra,Électronique,Chargeur,2,104.31,5,Carte bancaire,2.0,4.0,Livrée
+CMD0074034,2024-01-02,C00880,Casablanca,Casablanca-Settat,Mode,Jean,1,358.06,0,Virement,5.0,4.0,Retournée
+CMD0075087,2024-01-02,C12330,Témara,Rabat-Salé-Kénitra,Beauté,Shampoing,1,68.04,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0075109,2024-01-02,C19587,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,T-shirt,1,169.03,5,Paiement à la livraison,4.0,4.0,Livrée
+CMD0075368,2024-01-02,C20448,Tétouan,Tanger-Tétouan-Al Hoceïma,Fournitures,Calculatrice,1,115.23,0,Carte bancaire,5.0,2.0,Livrée
+CMD0076431,2024-01-02,C26869,Fès,Fès-Meknès,Alimentation,Miel,1,141.84,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0076774,2024-01-02,C19681,Casablanca,Casablanca-Settat,Mode,T-shirt,1,135.5,10,Paiement à la livraison,2.0,4.0,Livrée
+CMD0076870,2024-01-02,C37856,Tétouan,Tanger-Tétouan-Al Hoceïma,Beauté,Parfum,1,621.28,0,Carte bancaire,9.0,3.0,Livrée
+CMD0077706,2024-01-02,C31093,Rabat,Rabat-Salé-Kénitra,Beauté,Shampoing,1,58.48,5,Carte bancaire,3.0,5.0,Livrée
+CMD0078098,2024-01-02,C39045,Meknès,Fès-Meknès,Beauté,Huile d'argan,2,159.35,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0078361,2024-01-02,C07762,Salé,Rabat-Salé-Kénitra,Sport,Tapis de yoga,3,174.99,10,Paiement à la livraison,1.0,5.0,Livrée
+CMD0078669,2024-01-02,C31035,Casablanca,Casablanca-Settat,Mode,Djellaba,1,629.14,0,Paiement à la livraison,,,Annulée
+CMD0078983,2024-01-02,C32891,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,1,130.82,0,Carte bancaire,4.0,5.0,Livrée
+CMD0079065,2024-01-02,C05784,Agadir,Souss-Massa,Électronique,Smartwatch,1,863.98,0,Virement,4.0,5.0,Livrée
+CMD0079538,2024-01-02,C01581,Rabat,Rabat-Salé-Kénitra,Maison,Lampe,2,206.0,0,Virement,4.0,5.0,Livrée
+CMD0079604,2024-01-02,C30279,Marrakech,Marrakech-Safi,Informatique,Clavier,1,299.0,0,Carte bancaire,2.0,4.0,Livrée
+CMD0079696,2024-01-02,C00619,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Parfum,1,577.99,0,Paiement à la livraison,5.0,5.0,Livrée
+CMD0082035,2024-01-02,C32777,Témara,Rabat-Salé-Kénitra,Alimentation,Dattes,5,74.4,20,Paiement à la livraison,3.0,5.0,Livrée
+CMD0082613,2024-01-02,C10785,Marrakech,Marrakech-Safi,Informatique,Disque externe,1,635.12,0,Paiement à la livraison,8.0,4.0,Livrée
+CMD0082775,2024-01-02,C14535,Casablanca,Casablanca-Settat,Sport,Haltères,2,270.97,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0084220,2024-01-02,C13710,Casablanca,Casablanca-Settat,Informatique,Souris,1,139.2,10,Paiement à la livraison,1.0,5.0,Livrée
+CMD0084853,2024-01-02,C27669,Béni Mellal,Béni Mellal-Khénifra,Sport,Vélo,2,2764.23,0,Virement,9.0,2.0,Livrée
+CMD0085463,2024-01-02,C30103,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Cafetière,2,438.83,0,Paiement à la livraison,6.0,3.0,Livrée
+CMD0086067,2024-01-02,C35602,Casablanca,Casablanca-Settat,Maison,Lampe,1,230.89,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0086345,2024-01-02,C15255,Meknès,Fès-Meknès,Maison,Cafetière,2,362.61,0,Paiement à la livraison,5.0,3.0,Livrée
+CMD0086638,2024-01-02,C36211,Tanger,Tanger-Tétouan-Al Hoceïma,Informatique,Clavier,1,291.03,0,Paiement à la livraison,5.0,3.0,Livrée
+CMD0087184,2024-01-02,C34270,Béni Mellal,Béni Mellal-Khénifra,Maison,Aspirateur,3,1207.84,15,Carte bancaire,4.0,5.0,Livrée
+CMD0087222,2024-01-02,C01110,Oujda,Oriental,Alimentation,Thé,2,38.34,10,Paiement à la livraison,6.0,4.0,Livrée
+CMD0087349,2024-01-02,C02571,Rabat,Rabat-Salé-Kénitra,Mode,T-shirt,1,165.0,30,Paiement à la livraison,2.0,5.0,Livrée
+CMD0087832,2024-01-02,C01829,Marrakech,Marrakech-Safi,Mode,Jean,1,430.42,0,Paiement à la livraison,8.0,4.0,Livrée
+CMD0087965,2024-01-02,C25413,Casablanca,Casablanca-Settat,Informatique,Disque externe,1,716.36,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0088427,2024-01-02,C14904,Rabat,Rabat-Salé-Kénitra,Alimentation,Thé,1,52.06,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0089229,2024-01-02,C27816,Meknès,Fès-Meknès,Mode,Baskets,3,525.94,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0090304,2024-01-02,C02180,Salé,Rabat-Salé-Kénitra,Sport,Haltères,1,257.04,5,Paiement à la livraison,3.0,5.0,Livrée
+CMD0093172,2024-01-02,C21603,Marrakech,Marrakech-Safi,Beauté,Parfum,1,547.86,0,Paiement à la livraison,,,Annulée
+CMD0093865,2024-01-02,C35458,Tanger,Tanger-Tétouan-Al Hoceïma,Informatique,Disque externe,1,616.39,5,Carte bancaire,1.0,5.0,Livrée
+CMD0094335,2024-01-02,C34528,Meknès,Fès-Meknès,Maison,Service de vaisselle,1,335.18,0,Carte bancaire,3.0,3.0,Livrée
+CMD0095218,2024-01-02,C25182,Meknès,Fès-Meknès,Sport,Ballon,1,139.79,0,Carte bancaire,5.0,3.0,Livrée
+CMD0095260,2024-01-02,C14451,Rabat,Rabat-Salé-Kénitra,Fournitures,Stylos,1,25.09,30,Carte bancaire,3.0,4.0,Livrée
+CMD0095350,2024-01-02,C01124,Rabat,Rabat-Salé-Kénitra,Électronique,Écouteurs,3,341.89,10,Paiement à la livraison,2.0,5.0,Livrée
+CMD0096081,2024-01-02,C08508,Meknès,Fès-Meknès,Électronique,Chargeur,1,129.21,0,Paiement à la livraison,7.0,2.0,Livrée
+CMD0096230,2024-01-02,C24233,Casablanca,Casablanca-Settat,Sport,Haltères,1,240.23,0,Carte bancaire,2.0,5.0,Livrée
+CMD0096289,2024-01-02,C26780,Marrakech,Marrakech-Safi,Mode,Jean,1,362.51,0,Paiement à la livraison,6.0,2.0,Livrée
+CMD0096310,2024-01-02,C27128,Marrakech,Marrakech-Safi,Mode,Djellaba,1,824.6,10,Paiement à la livraison,6.0,4.0,Livrée
+CMD0096396,2024-01-02,C32187,Casablanca,Casablanca-Settat,Mode,Djellaba,3,664.59,0,Portefeuille mobile,3.0,4.0,Livrée
+CMD0096864,2024-01-02,C32735,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Vélo,1,2174.13,0,Paiement à la livraison,3.0,,Livrée
+CMD0097035,2024-01-02,C21860,Casablanca,Casablanca-Settat,Mode,T-shirt,1,142.65,0,Portefeuille mobile,2.0,4.0,Livrée
+CMD0097191,2024-01-02,C12139,Marrakech,Marrakech-Safi,Mode,Jean,1,466.71,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0098208,2024-01-02,C33293,Casablanca,Casablanca-Settat,Sport,Tapis de yoga,1,133.47,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0098476,2024-01-02,C25066,Béni Mellal,Béni Mellal-Khénifra,Maison,Cafetière,1,452.77,10,Carte bancaire,3.0,3.0,Retournée
+CMD0099337,2024-01-02,C24819,Kénitra,Rabat-Salé-Kénitra,Électronique,Écouteurs,2,306.76,0,Virement,2.0,5.0,Livrée
+CMD0099985,2024-01-02,C19884,Agadir,Souss-Massa,Mode,Jean,2,364.23,0,Carte bancaire,4.0,4.0,Livrée
+CMD0100294,2024-01-02,C18469,Marrakech,Marrakech-Safi,Électronique,Écouteurs,2,378.04,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0100879,2024-01-02,C23862,Kénitra,Rabat-Salé-Kénitra,Maison,Cafetière,4,440.96,10,Paiement à la livraison,3.0,2.0,Livrée
+CMD0100934,2024-01-02,C00834,Casablanca,Casablanca-Settat,Informatique,Disque externe,3,644.63,5,Paiement à la livraison,,,Annulée
+CMD0101682,2024-01-02,C35766,Marrakech,Marrakech-Safi,Maison,Lampe,1,243.38,0,Carte bancaire,6.0,3.0,Livrée
+CMD0102398,2024-01-02,C19147,Témara,Rabat-Salé-Kénitra,Électronique,Chargeur,3,120.05,10,Carte bancaire,3.0,5.0,Livrée
+CMD0103127,2024-01-02,C21874,Rabat,Rabat-Salé-Kénitra,Sport,Vélo,2,2115.57,0,Portefeuille mobile,3.0,4.0,Livrée
+CMD0103172,2024-01-02,C39277,Casablanca,Casablanca-Settat,Beauté,Parfum,1,579.43,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0103444,2024-01-02,C13330,Casablanca,Casablanca-Settat,Mode,Baskets,1,543.4,0,Carte bancaire,2.0,,Livrée
+CMD0104824,2024-01-02,C16557,Casablanca,Casablanca-Settat,Beauté,Shampoing,1,87.61,0,Carte bancaire,3.0,2.0,Livrée
+CMD0105164,2024-01-02,C11453,Casablanca,Casablanca-Settat,Sport,Tapis de yoga,1,151.27,0,Paiement à la livraison,3.0,2.0,Livrée
+CMD0105321,2024-01-02,C39359,Casablanca,Casablanca-Settat,Beauté,Huile d'argan,2,198.63,5,Carte bancaire,,,Annulée
+CMD0105494,2024-01-02,C00487,Agadir,Souss-Massa,Mode,Baskets,1,429.36,0,Virement,6.0,4.0,Livrée
+CMD0105862,2024-01-02,C35611,Rabat,Rabat-Salé-Kénitra,Mode,Jean,1,371.53,0,Paiement à la livraison,,,Annulée
+CMD0106144,2024-01-02,C17043,Tétouan,Tanger-Tétouan-Al Hoceïma,Fournitures,Stylos,1,27.32,0,Carte bancaire,3.0,5.0,Livrée
+CMD0106546,2024-01-02,C00409,Casablanca,Casablanca-Settat,Électronique,Écouteurs,3,441.78,5,Paiement à la livraison,1.0,4.0,Livrée
+CMD0108255,2024-01-02,C29391,Agadir,Souss-Massa,Maison,Cafetière,3,414.23,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0108320,2024-01-02,C21651,Tanger,Tanger-Tétouan-Al Hoceïma,Fournitures,Cahiers,1,28.69,0,Paiement à la livraison,5.0,4.0,Livrée
+CMD0109610,2024-01-02,C20057,Kénitra,Rabat-Salé-Kénitra,Électronique,Smartphone,1,3343.13,15,Paiement à la livraison,5.0,4.0,Livrée
+CMD0109953,2024-01-02,C32384,Kénitra,Rabat-Salé-Kénitra,Beauté,Crème,1,143.93,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0110432,2024-01-02,C14332,Oujda,Oriental,Électronique,Smartphone,2,3328.69,0,Carte bancaire,3.0,4.0,Livrée
+CMD0110607,2024-01-02,C14592,Marrakech,Marrakech-Safi,Alimentation,Thé,1,61.88,15,Carte bancaire,3.0,5.0,Livrée
+CMD0111277,2024-01-02,C08196,Marrakech,Marrakech-Safi,Mode,Djellaba,1,567.79,20,Carte bancaire,3.0,4.0,Livrée
+CMD0111302,2024-01-02,C14559,Salé,Rabat-Salé-Kénitra,Électronique,Écouteurs,5,365.85,0,Carte bancaire,3.0,5.0,Livrée
+CMD0112316,2024-01-02,C00384,Témara,Rabat-Salé-Kénitra,Électronique,Smartwatch,2,882.1,5,Portefeuille mobile,2.0,4.0,Livrée
+CMD0112793,2024-01-02,C21615,Témara,Rabat-Salé-Kénitra,Sport,Haltères,3,216.8,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0113379,2024-01-02,C05279,Casablanca,Casablanca-Settat,Beauté,Parfum,2,570.75,10,Paiement à la livraison,5.0,3.0,Livrée
+CMD0113481,2024-01-02,C19937,Kénitra,Rabat-Salé-Kénitra,Alimentation,Thé,1,59.88,0,Paiement à la livraison,,,Annulée
+CMD0114186,2024-01-02,C00085,Rabat,Rabat-Salé-Kénitra,Maison,Lampe,2,220.73,5,Paiement à la livraison,3.0,5.0,Livrée
+CMD0114571,2024-01-02,C25817,Agadir,Souss-Massa,Beauté,Shampoing,1,54.89,30,Paiement à la livraison,6.0,4.0,Livrée
+CMD0115034,2024-01-02,C20948,Tétouan,Tanger-Tétouan-Al Hoceïma,Informatique,Disque externe,1,711.03,0,Carte bancaire,9.0,2.0,Livrée
+CMD0115510,2024-01-02,C17333,Marrakech,Marrakech-Safi,Sport,Ballon,1,117.73,0,Paiement à la livraison,5.0,3.0,Livrée
+CMD0115908,2024-01-02,C24594,Rabat,Rabat-Salé-Kénitra,Sport,Vélo,2,2109.34,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0116089,2024-01-02,C03328,Casablanca,Casablanca-Settat,Électronique,Chargeur,1,120.33,5,Carte bancaire,2.0,4.0,Retournée
+CMD0116212,2024-01-02,C29229,Marrakech,Marrakech-Safi,Sport,Ballon,3,140.61,5,Paiement à la livraison,7.0,3.0,Livrée
+CMD0116334,2024-01-02,C39753,Oujda,Oriental,Mode,Djellaba,2,953.94,5,Paiement à la livraison,4.0,3.0,Livrée
+CMD0117247,2024-01-02,C21993,Casablanca,Casablanca-Settat,Mode,T-shirt,1,176.32,0,Virement,1.0,3.0,Livrée
+CMD0117321,2024-01-02,C05612,Agadir,Souss-Massa,Beauté,Parfum,4,616.59,10,Carte bancaire,4.0,3.0,Livrée
+CMD0117368,2024-01-02,C22507,Salé,Rabat-Salé-Kénitra,Fournitures,Cartable,3,191.55,20,Paiement à la livraison,1.0,5.0,Livrée
+CMD0117378,2024-01-02,C34487,Béni Mellal,Béni Mellal-Khénifra,Électronique,Chargeur,2,114.78,0,Paiement à la livraison,5.0,3.0,Livrée
+CMD0117513,2024-01-02,C05135,Laâyoune,Laâyoune-Sakia El Hamra,Maison,Lampe,1,187.88,0,Carte bancaire,6.0,3.0,Livrée
+CMD0117537,2024-01-02,C36491,Marrakech,Marrakech-Safi,Maison,Lampe,3,166.55,5,Paiement à la livraison,5.0,3.0,Livrée
+CMD0117912,2024-01-02,C24320,Agadir,Souss-Massa,Beauté,Parfum,1,566.32,30,Carte bancaire,5.0,4.0,Retournée
+CMD0118003,2024-01-02,C18814,Oujda,Oriental,Beauté,Crème,4,150.32,5,Carte bancaire,3.0,4.0,Livrée
+CMD0118078,2024-01-02,C32399,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Chargeur,1,118.56,0,Carte bancaire,5.0,5.0,Livrée
+CMD0118528,2024-01-02,C37108,Salé,Rabat-Salé-Kénitra,Mode,Baskets,1,463.81,15,Paiement à la livraison,1.0,5.0,Livrée
+CMD0118924,2024-01-02,C35829,Casablanca,Casablanca-Settat,Mode,Baskets,1,604.47,15,Paiement à la livraison,3.0,3.0,Livrée
+CMD0119438,2024-01-02,C14457,Oujda,Oriental,Beauté,Crème,2,143.98,0,Carte bancaire,4.0,4.0,Livrée
+CMD0120555,2024-01-02,C33984,Rabat,Rabat-Salé-Kénitra,Électronique,Chargeur,4,111.62,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0120680,2024-01-02,C01488,Meknès,Fès-Meknès,Électronique,Écouteurs,1,402.26,5,Paiement à la livraison,5.0,4.0,Livrée
+CMD0121738,2024-01-02,C19938,Oujda,Oriental,Alimentation,Thé,3,47.85,15,Carte bancaire,5.0,5.0,Livrée
+CMD0122309,2024-01-02,C32366,Casablanca,Casablanca-Settat,Beauté,Shampoing,2,53.88,30,Carte bancaire,1.0,5.0,Livrée
+CMD0122890,2024-01-02,C17244,Rabat,Rabat-Salé-Kénitra,Électronique,Écouteurs,2,358.97,5,Carte bancaire,2.0,4.0,Retournée
+CMD0122996,2024-01-02,C14291,Laâyoune,Laâyoune-Sakia El Hamra,Sport,Ballon,1,127.4,0,Paiement à la livraison,6.0,4.0,Livrée
+CMD0123972,2024-01-02,C20530,Kénitra,Rabat-Salé-Kénitra,Maison,Service de vaisselle,2,286.16,10,Carte bancaire,4.0,4.0,Livrée
+CMD0124895,2024-01-02,C26000,Oujda,Oriental,Sport,Tapis de yoga,1,183.45,0,Paiement à la livraison,,,Annulée
+CMD0125396,2024-01-02,C33495,Marrakech,Marrakech-Safi,Maison,Service de vaisselle,1,249.35,15,Paiement à la livraison,4.0,4.0,Retournée
+CMD0125808,2024-01-02,C15042,Casablanca,Casablanca-Settat,Mode,Jean,1,312.32,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0125901,2024-01-02,C35424,Kénitra,Rabat-Salé-Kénitra,Informatique,Ordinateur portable,1,5828.34,0,Paiement à la livraison,5.0,3.0,Retournée
+CMD0126048,2024-01-02,C14889,Casablanca,Casablanca-Settat,Mode,Djellaba,1,600.08,0,Carte bancaire,2.0,5.0,Livrée
+CMD0126245,2024-01-02,C08770,Rabat,Rabat-Salé-Kénitra,Maison,Aspirateur,1,1026.31,5,Paiement à la livraison,3.0,4.0,Livrée
+CMD0126989,2024-01-02,C02009,Casablanca,Casablanca-Settat,Fournitures,Cahiers,2,34.02,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0127240,2024-01-02,C38624,Marrakech,Marrakech-Safi,Mode,Baskets,2,610.28,0,Carte bancaire,2.0,3.0,Retournée
+CMD0127471,2024-01-02,C21093,Tétouan,Tanger-Tétouan-Al Hoceïma,Alimentation,Huile d'olive,1,109.24,5,Carte bancaire,3.0,5.0,Livrée
+CMD0128532,2024-01-02,C27481,Casablanca,Casablanca-Settat,Mode,Djellaba,1,662.12,0,Carte bancaire,3.0,5.0,Retournée
+CMD0128594,2024-01-02,C13896,Laâyoune,Laâyoune-Sakia El Hamra,Électronique,Écouteurs,1,455.21,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0128686,2024-01-02,C31280,Fès,Fès-Meknès,Maison,Aspirateur,1,1388.03,5,Carte bancaire,3.0,5.0,Livrée
+CMD0129383,2024-01-02,C03564,Oujda,Oriental,Sport,Haltères,1,235.53,0,Paiement à la livraison,7.0,2.0,Retournée
+CMD0129509,2024-01-02,C08901,Fès,Fès-Meknès,Mode,Jean,1,325.63,10,Carte bancaire,2.0,4.0,Livrée
+CMD0130046,2024-01-02,C29927,Salé,Rabat-Salé-Kénitra,Mode,Djellaba,1,854.21,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0130238,2024-01-02,C08137,Tétouan,Tanger-Tétouan-Al Hoceïma,Électronique,Smartphone,3,3336.88,10,Paiement à la livraison,7.0,2.0,Livrée
+CMD0130491,2024-01-02,C08060,Béni Mellal,Béni Mellal-Khénifra,Mode,T-shirt,1,156.32,0,Virement,5.0,3.0,Livrée
+CMD0130678,2024-01-02,C15321,Rabat,Rabat-Salé-Kénitra,Maison,Aspirateur,1,1348.74,0,Carte bancaire,3.0,4.0,Livrée
+CMD0131124,2024-01-02,C29740,Rabat,Rabat-Salé-Kénitra,Maison,Cafetière,2,399.23,10,Paiement à la livraison,1.0,5.0,Livrée
+CMD0131155,2024-01-02,C22308,Kénitra,Rabat-Salé-Kénitra,Mode,T-shirt,1,144.24,0,Carte bancaire,3.0,4.0,Livrée
+CMD0131316,2024-01-02,C37283,Kénitra,Rabat-Salé-Kénitra,Alimentation,Thé,2,51.29,10,Paiement à la livraison,,,Annulée
+CMD0131487,2024-01-02,C16697,Agadir,Souss-Massa,Informatique,Disque externe,1,619.88,0,Portefeuille mobile,4.0,4.0,Livrée
+CMD0131852,2024-01-02,C12914,Marrakech,Marrakech-Safi,Informatique,Ordinateur portable,1,7049.01,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0132002,2024-01-02,C23795,Casablanca,Casablanca-Settat,Électronique,Chargeur,2,127.43,5,Paiement à la livraison,3.0,,Livrée
+CMD0132202,2024-01-02,C10974,Tanger,Tanger-Tétouan-Al Hoceïma,Informatique,Souris,2,150.61,0,Paiement à la livraison,8.0,4.0,Livrée
+CMD0132221,2024-01-02,C06367,Marrakech,Marrakech-Safi,Informatique,Ordinateur portable,1,5908.31,20,Paiement à la livraison,4.0,4.0,Livrée
+CMD0132305,2024-01-02,C39370,Meknès,Fès-Meknès,Maison,Lampe,1,179.54,0,Paiement à la livraison,4.0,4.0,Retournée
+CMD0133113,2024-01-02,C27844,Meknès,Fès-Meknès,Sport,Ballon,1,117.94,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0133140,2024-01-02,C03619,Fès,Fès-Meknès,Sport,Vélo,1,2593.09,15,Paiement à la livraison,5.0,3.0,Retournée
+CMD0133577,2024-01-02,C30385,Rabat,Rabat-Salé-Kénitra,Mode,Baskets,1,607.77,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0134154,2024-01-02,C14357,Rabat,Rabat-Salé-Kénitra,Maison,Aspirateur,1,1375.43,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0134591,2024-01-02,C32348,Béni Mellal,Béni Mellal-Khénifra,Mode,Baskets,1,517.86,10,Paiement à la livraison,5.0,4.0,Livrée
+CMD0134701,2024-01-02,C29703,Agadir,Souss-Massa,Électronique,Smartwatch,1,854.94,15,Paiement à la livraison,8.0,3.0,Livrée
+CMD0135604,2024-01-02,C17893,Marrakech,Marrakech-Safi,Sport,Haltères,2,226.14,0,Carte bancaire,5.0,4.0,Livrée
+CMD0135965,2024-01-02,C36203,Casablanca,Casablanca-Settat,Fournitures,Stylos,2,27.49,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0135996,2024-01-02,C32170,Béni Mellal,Béni Mellal-Khénifra,Alimentation,Miel,1,152.64,0,Carte bancaire,5.0,3.0,Livrée
+CMD0136002,2024-01-02,C00521,Oujda,Oriental,Alimentation,Thé,3,50.55,0,Carte bancaire,3.0,3.0,Livrée
+CMD0136437,2024-01-02,C30818,Oujda,Oriental,Maison,Aspirateur,3,1019.14,0,Carte bancaire,3.0,5.0,Retournée
+CMD0137059,2024-01-02,C08684,Oujda,Oriental,Fournitures,Cahiers,1,30.01,0,Carte bancaire,4.0,4.0,Livrée
+CMD0137299,2024-01-02,C35449,Marrakech,Marrakech-Safi,Mode,Baskets,1,512.49,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0137933,2024-01-02,C22529,Salé,Rabat-Salé-Kénitra,Électronique,Smartwatch,4,708.81,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0137937,2024-01-02,C12868,Casablanca,Casablanca-Settat,Maison,Cafetière,1,371.88,20,Paiement à la livraison,3.0,4.0,Livrée
+CMD0138247,2024-01-02,C00655,Tétouan,Tanger-Tétouan-Al Hoceïma,Mode,Jean,1,369.2,5,Paiement à la livraison,2.0,5.0,Livrée
+CMD0138691,2024-01-02,C13386,Meknès,Fès-Meknès,Beauté,Parfum,2,524.24,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0138702,2024-01-02,C09084,Tétouan,Tanger-Tétouan-Al Hoceïma,Informatique,Ordinateur portable,2,8513.3,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0138849,2024-01-02,C08795,Casablanca,Casablanca-Settat,Informatique,Clavier,2,279.12,15,Carte bancaire,5.0,3.0,Livrée
+CMD0138853,2024-01-02,C00794,Tanger,Tanger-Tétouan-Al Hoceïma,Maison,Lampe,1,181.67,0,Carte bancaire,4.0,3.0,Retournée
+CMD0139738,2024-01-02,C28297,Témara,Rabat-Salé-Kénitra,Fournitures,Stylos,4,24.29,0,Carte bancaire,2.0,4.0,Livrée
+CMD0140436,2024-01-02,C21212,Témara,Rabat-Salé-Kénitra,Fournitures,Cartable,2,210.49,0,Carte bancaire,3.0,4.0,Livrée
+CMD0140671,2024-01-02,C36905,Rabat,Rabat-Salé-Kénitra,Maison,Cafetière,4,463.54,20,Paiement à la livraison,4.0,4.0,Livrée
+CMD0140877,2024-01-02,C13116,Casablanca,Casablanca-Settat,Fournitures,Calculatrice,2,126.22,10,Paiement à la livraison,3.0,4.0,Livrée
+CMD0140902,2024-01-02,C31291,Fès,Fès-Meknès,Électronique,Chargeur,4,113.7,5,Paiement à la livraison,3.0,3.0,Livrée
+CMD0141146,2024-01-02,C35933,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Vélo,1,2856.92,0,Carte bancaire,3.0,3.0,Livrée
+CMD0141252,2024-01-02,C36834,Fès,Fès-Meknès,Alimentation,Miel,1,175.39,0,Virement,3.0,4.0,Livrée
+CMD0142860,2024-01-02,C31939,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,Djellaba,1,713.35,30,Virement,5.0,4.0,Livrée
+CMD0143302,2024-01-02,C25770,Fès,Fès-Meknès,Maison,Cafetière,1,483.52,20,Carte bancaire,2.0,4.0,Livrée
+CMD0144155,2024-01-02,C39921,Marrakech,Marrakech-Safi,Électronique,Chargeur,1,109.87,5,Carte bancaire,2.0,4.0,Livrée
+CMD0144215,2024-01-02,C03342,Salé,Rabat-Salé-Kénitra,Maison,Service de vaisselle,3,333.22,5,Paiement à la livraison,3.0,4.0,Livrée
+CMD0146015,2024-01-02,C10106,Laâyoune,Laâyoune-Sakia El Hamra,Mode,Baskets,1,483.16,0,Paiement à la livraison,7.0,3.0,Livrée
+CMD0146783,2024-01-02,C38567,Agadir,Souss-Massa,Fournitures,Cartable,4,203.36,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0147487,2024-01-02,C17139,Salé,Rabat-Salé-Kénitra,Beauté,Shampoing,1,73.09,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0147687,2024-01-02,C38923,Meknès,Fès-Meknès,Électronique,Écouteurs,1,374.6,20,Carte bancaire,7.0,1.0,Livrée
+CMD0148592,2024-01-02,C18550,Casablanca,Casablanca-Settat,Alimentation,Thé,1,61.26,10,Carte bancaire,2.0,4.0,Livrée
+CMD0149326,2024-01-02,C21000,Casablanca,Casablanca-Settat,Électronique,Écouteurs,2,362.46,10,Virement,4.0,4.0,Livrée
+CMD0149333,2024-01-02,C30945,Casablanca,Casablanca-Settat,Électronique,Smartwatch,1,902.36,5,Carte bancaire,3.0,5.0,Livrée
+CMD0149561,2024-01-02,C07746,Témara,Rabat-Salé-Kénitra,Électronique,Chargeur,1,126.65,5,Paiement à la livraison,1.0,5.0,Livrée
+CMD0151465,2024-01-02,C12309,Agadir,Souss-Massa,Maison,Cafetière,2,424.57,0,Paiement à la livraison,7.0,3.0,Livrée
+CMD0152293,2024-01-02,C23422,Casablanca,Casablanca-Settat,Électronique,Chargeur,3,116.11,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0153183,2024-01-02,C36237,Tanger,Tanger-Tétouan-Al Hoceïma,Alimentation,Miel,1,185.28,0,Carte bancaire,5.0,4.0,Livrée
+CMD0153487,2024-01-02,C35806,Tétouan,Tanger-Tétouan-Al Hoceïma,Alimentation,Dattes,2,71.05,0,Carte bancaire,5.0,3.0,Livrée
+CMD0154153,2024-01-02,C03141,Casablanca,Casablanca-Settat,Mode,Djellaba,2,557.89,10,Paiement à la livraison,2.0,5.0,Livrée
+CMD0154222,2024-01-02,C28000,Kénitra,Rabat-Salé-Kénitra,Sport,Tapis de yoga,1,143.68,0,Virement,1.0,4.0,Livrée
+CMD0154361,2024-01-02,C21770,Casablanca,Casablanca-Settat,Beauté,Huile d'argan,1,224.14,15,Carte bancaire,2.0,,Livrée
+CMD0155724,2024-01-02,C20504,Rabat,Rabat-Salé-Kénitra,Alimentation,Dattes,3,65.5,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0156011,2024-01-02,C18804,Rabat,Rabat-Salé-Kénitra,Beauté,Shampoing,2,63.88,10,Carte bancaire,1.0,3.0,Livrée
+CMD0156158,2024-01-02,C31966,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Huile d'argan,1,154.51,10,Virement,3.0,4.0,Livrée
+CMD0156635,2024-01-02,C27091,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Écouteurs,1,370.42,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0156758,2024-01-02,C18524,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,Djellaba,1,549.09,0,Carte bancaire,,,Annulée
+CMD0157091,2024-01-02,C17425,Fès,Fès-Meknès,Mode,T-shirt,1,160.72,10,Carte bancaire,7.0,2.0,Livrée
+CMD0157152,2024-01-02,C30994,Marrakech,Marrakech-Safi,Électronique,Chargeur,1,125.49,0,Carte bancaire,6.0,4.0,Livrée
+CMD0157735,2024-01-02,C08505,Marrakech,Marrakech-Safi,Maison,Lampe,1,192.47,5,Paiement à la livraison,5.0,4.0,Livrée
+CMD0158004,2024-01-02,C13124,Casablanca,Casablanca-Settat,Mode,Baskets,1,481.29,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0158347,2024-01-02,C37188,Béni Mellal,Béni Mellal-Khénifra,Alimentation,Thé,1,49.33,0,Carte bancaire,4.0,4.0,Livrée
+CMD0159359,2024-01-02,C39183,Kénitra,Rabat-Salé-Kénitra,Maison,Cafetière,1,402.06,15,Carte bancaire,3.0,3.0,Livrée
+CMD0159591,2024-01-02,C37105,Meknès,Fès-Meknès,Sport,Tapis de yoga,3,143.11,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0159841,2024-01-02,C24887,Tétouan,Tanger-Tétouan-Al Hoceïma,Mode,T-shirt,1,153.1,15,Carte bancaire,5.0,3.0,Retournée
+CMD0159911,2024-01-02,C07128,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Ballon,2,126.86,0,Carte bancaire,1.0,5.0,Livrée
+CMD0160183,2024-01-02,C18196,Kénitra,Rabat-Salé-Kénitra,Maison,Cafetière,1,362.67,10,Paiement à la livraison,,,Annulée
+CMD0161582,2024-01-02,C10634,Kénitra,Rabat-Salé-Kénitra,Alimentation,Huile d'olive,1,113.81,5,Paiement à la livraison,2.0,5.0,Livrée
+CMD0162260,2024-01-02,C06710,Casablanca,Casablanca-Settat,Maison,Cafetière,1,386.42,10,Carte bancaire,,,Annulée
+CMD0162654,2024-01-02,C28142,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Huile d'argan,1,156.68,0,Carte bancaire,2.0,4.0,Livrée
+CMD0162897,2024-01-02,C29030,Tanger,Tanger-Tétouan-Al Hoceïma,Sport,Haltères,2,274.84,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0162968,2024-01-02,C32209,Fès,Fès-Meknès,Mode,Jean,1,330.37,0,Carte bancaire,8.0,3.0,Livrée
+CMD0162969,2024-01-02,C28070,Tanger,Tanger-Tétouan-Al Hoceïma,Informatique,Ordinateur portable,2,6857.65,0,Paiement à la livraison,6.0,4.0,Livrée
+CMD0163397,2024-01-02,C22340,Agadir,Souss-Massa,Alimentation,Dattes,3,80.02,10,Paiement à la livraison,4.0,3.0,Livrée
+CMD0163493,2024-01-02,C03637,Marrakech,Marrakech-Safi,Mode,Djellaba,1,773.23,20,Carte bancaire,4.0,3.0,Livrée
+CMD0163508,2024-01-02,C36695,Kénitra,Rabat-Salé-Kénitra,Alimentation,Dattes,1,61.23,0,Paiement à la livraison,4.0,3.0,Livrée
+CMD0164675,2024-01-02,C26570,Béni Mellal,Béni Mellal-Khénifra,Électronique,Smartphone,2,3124.09,0,Portefeuille mobile,5.0,4.0,Livrée
+CMD0164789,2024-01-02,C18927,Casablanca,Casablanca-Settat,Maison,Aspirateur,1,1448.77,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0164855,2024-01-02,C14074,Kénitra,Rabat-Salé-Kénitra,Électronique,Smartwatch,1,937.49,0,Carte bancaire,2.0,4.0,Livrée
+CMD0165649,2024-01-02,C37242,Casablanca,Casablanca-Settat,Alimentation,Huile d'olive,1,114.03,5,Paiement à la livraison,2.0,3.0,Livrée
+CMD0166547,2024-01-02,C34764,Rabat,Rabat-Salé-Kénitra,Sport,Vélo,2,3026.65,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0166578,2024-01-02,C10488,Casablanca,Casablanca-Settat,Alimentation,Dattes,1,61.83,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0167250,2024-01-02,C00798,Kénitra,Rabat-Salé-Kénitra,Mode,Baskets,1,563.72,5,Carte bancaire,1.0,4.0,Livrée
+CMD0167648,2024-01-02,C00332,Tétouan,Tanger-Tétouan-Al Hoceïma,Alimentation,Thé,1,51.68,0,Paiement à la livraison,3.0,5.0,Livrée
+CMD0168509,2024-01-02,C09765,Rabat,Rabat-Salé-Kénitra,Fournitures,Calculatrice,1,115.74,0,Carte bancaire,1.0,4.0,Livrée
+CMD0168526,2024-01-02,C31975,Fès,Fès-Meknès,Alimentation,Miel,4,125.8,0,Carte bancaire,2.0,4.0,Livrée
+CMD0168587,2024-01-02,C24613,Laâyoune,Laâyoune-Sakia El Hamra,Électronique,Écouteurs,2,342.5,0,Paiement à la livraison,1.0,3.0,Livrée
+CMD0170765,2024-01-02,C27708,Laâyoune,Laâyoune-Sakia El Hamra,Beauté,Shampoing,2,65.66,15,Paiement à la livraison,4.0,5.0,Livrée
+CMD0171420,2024-01-02,C09192,Tanger,Tanger-Tétouan-Al Hoceïma,Électronique,Chargeur,1,150.4,0,Carte bancaire,4.0,4.0,Livrée
+CMD0171812,2024-01-02,C29009,Marrakech,Marrakech-Safi,Électronique,Smartphone,1,3123.81,15,Paiement à la livraison,8.0,3.0,Livrée
+CMD0171944,2024-01-02,C37124,Meknès,Fès-Meknès,Mode,Jean,2,290.53,0,Paiement à la livraison,4.0,5.0,Livrée
+CMD0173763,2024-01-02,C12446,Meknès,Fès-Meknès,Informatique,Disque externe,1,717.7,0,Carte bancaire,3.0,5.0,Livrée
+CMD0174821,2024-01-02,C12955,Casablanca,Casablanca-Settat,Maison,Service de vaisselle,2,392.73,15,Paiement à la livraison,3.0,3.0,Livrée
+CMD0175976,2024-01-02,C33336,Agadir,Souss-Massa,Beauté,Parfum,2,543.44,0,Virement,6.0,4.0,Livrée
+CMD0176166,2024-01-02,C35282,Tanger,Tanger-Tétouan-Al Hoceïma,Informatique,Ordinateur portable,1,9062.85,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0177021,2024-01-02,C01295,Marrakech,Marrakech-Safi,Mode,T-shirt,1,172.58,0,Carte bancaire,3.0,5.0,Livrée
+CMD0177045,2024-01-02,C31926,Casablanca,Casablanca-Settat,Maison,Service de vaisselle,1,387.45,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0178335,2024-01-02,C07441,Oujda,Oriental,Mode,T-shirt,1,119.19,0,Carte bancaire,5.0,5.0,Livrée
+CMD0179364,2024-01-02,C31313,Laâyoune,Laâyoune-Sakia El Hamra,Fournitures,Cartable,4,259.4,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0179660,2024-01-02,C37764,Kénitra,Rabat-Salé-Kénitra,Mode,Jean,1,427.82,30,Carte bancaire,2.0,3.0,Livrée
+CMD0179911,2024-01-02,C14921,Rabat,Rabat-Salé-Kénitra,Mode,Djellaba,1,588.39,5,Carte bancaire,3.0,4.0,Livrée
+CMD0180189,2024-01-02,C32040,Salé,Rabat-Salé-Kénitra,Alimentation,Huile d'olive,1,123.58,5,Paiement à la livraison,4.0,4.0,Livrée
+CMD0181326,2024-01-02,C26633,Oujda,Oriental,Informatique,Disque externe,1,702.95,15,Carte bancaire,3.0,3.0,Livrée
+CMD0182361,2024-01-02,C07602,Kénitra,Rabat-Salé-Kénitra,Mode,Baskets,2,509.7,5,Carte bancaire,2.0,4.0,Livrée
+CMD0182696,2024-01-02,C19136,Salé,Rabat-Salé-Kénitra,Sport,Haltères,1,187.05,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0183898,2024-01-02,C29435,Oujda,Oriental,Mode,Baskets,2,686.26,0,Carte bancaire,3.0,4.0,Livrée
+CMD0184194,2024-01-02,C22051,Kénitra,Rabat-Salé-Kénitra,Beauté,Parfum,1,569.73,0,Carte bancaire,1.0,4.0,Livrée
+CMD0185026,2024-01-02,C16118,Casablanca,Casablanca-Settat,Mode,Jean,2,347.75,0,Virement,3.0,3.0,Livrée
+CMD0185079,2024-01-02,C18678,Marrakech,Marrakech-Safi,Mode,T-shirt,2,215.12,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0185981,2024-01-02,C11479,Tanger,Tanger-Tétouan-Al Hoceïma,Alimentation,Huile d'olive,1,105.55,0,Paiement à la livraison,3.0,3.0,Livrée
+CMD0186278,2024-01-02,C22554,Casablanca,Casablanca-Settat,Alimentation,Thé,1,47.49,15,Carte bancaire,2.0,4.0,Livrée
+CMD0186510,2024-01-02,C29480,Tanger,Tanger-Tétouan-Al Hoceïma,Alimentation,Dattes,1,60.74,5,Paiement à la livraison,5.0,4.0,Livrée
+CMD0186863,2024-01-02,C10924,Meknès,Fès-Meknès,Informatique,Souris,1,188.05,15,Paiement à la livraison,10.0,2.0,Livrée
+CMD0187040,2024-01-02,C28730,Salé,Rabat-Salé-Kénitra,Électronique,Écouteurs,1,375.95,0,Carte bancaire,2.0,5.0,Livrée
+CMD0187121,2024-01-02,C20231,Tanger,Tanger-Tétouan-Al Hoceïma,Alimentation,Huile d'olive,1,120.1,10,Paiement à la livraison,8.0,2.0,Livrée
+CMD0188139,2024-01-02,C31763,Marrakech,Marrakech-Safi,Électronique,Smartphone,1,3162.91,15,Paiement à la livraison,2.0,5.0,Livrée
+CMD0189043,2024-01-02,C01329,Laâyoune,Laâyoune-Sakia El Hamra,Alimentation,Thé,1,47.97,5,Paiement à la livraison,,,Annulée
+CMD0190235,2024-01-02,C34557,Oujda,Oriental,Sport,Haltères,1,247.63,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0191785,2024-01-02,C23761,Rabat,Rabat-Salé-Kénitra,Informatique,Disque externe,1,609.94,0,Carte bancaire,3.0,4.0,Livrée
+CMD0192141,2024-01-02,C35794,Oujda,Oriental,Alimentation,Dattes,1,57.28,0,Portefeuille mobile,5.0,4.0,Livrée
+CMD0192430,2024-01-02,C39570,Témara,Rabat-Salé-Kénitra,Mode,Baskets,1,535.48,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0192571,2024-01-02,C20265,,Fès-Meknès,Mode,Baskets,4,603.56,20,Paiement à la livraison,9.0,3.0,Livrée
+CMD0193036,2024-01-02,C14128,Marrakech,Marrakech-Safi,Mode,Djellaba,2,765.67,15,Paiement à la livraison,5.0,4.0,Retournée
+CMD0193558,2024-01-02,C22519,Béni Mellal,Béni Mellal-Khénifra,Beauté,Crème,2,134.37,0,Paiement à la livraison,1.0,4.0,Livrée
+CMD0193999,2024-01-02,C27503,Casablanca,Casablanca-Settat,Sport,Tapis de yoga,2,139.62,0,Paiement à la livraison,1.0,3.0,Livrée
+CMD0194132,2024-01-02,C28267,Rabat,Rabat-Salé-Kénitra,Alimentation,Dattes,1,51.79,0,Paiement à la livraison,1.0,5.0,Livrée
+CMD0194202,2024-01-02,C21872,Agadir,Souss-Massa,Maison,Aspirateur,2,1544.9,0,Virement,3.0,4.0,Livrée
+CMD0194582,2024-01-02,C17412,Oujda,Oriental,Sport,Ballon,1,111.83,15,Virement,,,Annulée
+CMD0194997,2024-01-02,C31428,Salé,Rabat-Salé-Kénitra,Alimentation,Huile d'olive,1,100.86,0,Carte bancaire,6.0,3.0,Livrée
+CMD0194997,2024-01-02,C31428,Salé,Rabat-Salé-Kénitra,Alimentation,Huile d'olive,1,100.86,0,Carte bancaire,6.0,3.0,Livrée
+CMD0195337,2024-01-02,C31647,Kénitra,Rabat-Salé-Kénitra,Alimentation,Dattes,2,59.83,0,Portefeuille mobile,2.0,4.0,Livrée
+CMD0196177,2024-01-02,C36342,Fès,Fès-Meknès,Fournitures,Stylos,1,23.24,0,Paiement à la livraison,3.0,4.0,Livrée
+CMD0196573,2024-01-02,C27132,Casablanca,Casablanca-Settat,Mode,T-shirt,2,170.12,15,Carte bancaire,1.0,5.0,Livrée
+CMD0197218,2024-01-02,C12025,Casablanca,Casablanca-Settat,Mode,T-shirt,2,119.88,10,Paiement à la livraison,4.0,3.0,Livrée
+CMD0197667,2024-01-02,C36437,Salé,Rabat-Salé-Kénitra,Sport,Ballon,2,117.07,0,Carte bancaire,1.0,5.0,Livrée
+CMD0197792,2024-01-02,C38801,Casablanca,Casablanca-Settat,Sport,Vélo,1,2372.55,0,Virement,4.0,3.0,Livrée
+CMD0198555,2024-01-02,C14706,Tanger,Tanger-Tétouan-Al Hoceïma,Informatique,Ordinateur portable,1,7762.29,0,Carte bancaire,5.0,4.0,Livrée
+CMD0198866,2024-01-02,C05396,Rabat,Rabat-Salé-Kénitra,Alimentation,Miel,1,171.24,5,Paiement à la livraison,3.0,5.0,Retournée
+CMD0199305,2024-01-02,C32376,Salé,Rabat-Salé-Kénitra,Alimentation,Miel,2,152.33,0,Paiement à la livraison,2.0,5.0,Livrée
+CMD0199785,2024-01-02,C21835,Tanger,Tanger-Tétouan-Al Hoceïma,Beauté,Shampoing,1,70.93,10,Carte bancaire,4.0,4.0,Livrée
+CMD0201258,2024-01-02,C00028,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,Baskets,2,425.79,10,Carte bancaire,4.0,3.0,Retournée
+CMD0201735,2024-01-02,C08009,Agadir,Souss-Massa,Beauté,Shampoing,1,62.52,0,Carte bancaire,2.0,2.0,Livrée
+CMD0202187,2024-01-02,C11499,Casablanca,Casablanca-Settat,Mode,Baskets,1,615.06,0,Paiement à la livraison,2.0,4.0,Livrée
+CMD0203306,2024-01-02,C17974,Salé,Rabat-Salé-Kénitra,Mode,Djellaba,3,682.15,0,Carte bancaire,2.0,3.0,Livrée
+CMD0204897,2024-01-02,C35782,Tanger,Tanger-Tétouan-Al Hoceïma,Mode,Jean,1,346.29,5,Carte bancaire,4.0,3.0,Livrée
+CMD0204922,2024-01-02,C15072,Rabat,Rabat-Salé-Kénitra,Mode,Djellaba,1,599.79,0,Paiement à la livraison,4.0,4.0,Livrée
+CMD0204933,2024-01-02,C02777,Tétouan,Tanger-Tétouan-Al Hoceïma,Informatique,Disque externe,1,605.8,0,Carte bancaire,5.0,4.0,Livrée
