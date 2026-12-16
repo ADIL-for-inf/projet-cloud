@@ -1,0 +1,63 @@
+Tu es un analyste business e-commerce. Rédige un résumé exécutif clair en français (3 à 4 paragraphes) à partir des indicateurs agrégés suivants (issus de 249 960 ventes nettoyées au Maroc en 2024) :
+
+1. Chiffre d'affaires par catégorie :
+- Informatique : 73609641.25 MAD (23904 commandes)
+- Électronique : 59497476.16 MAD (38466 commandes)
+- Mode : 27131484.56 MAD (43646 commandes)
+- Maison : 21684495.61 MAD (27226 commandes)
+- Sport : 20636860.91 MAD (19287 commandes)
+- Beauté : 8047180.14 MAD (23970 commandes)
+- Alimentation : 4773094.39 MAD (34449 commandes)
+- Fournitures : 2053980.29 MAD (14048 commandes)
+
+2. Évolution mensuelle du chiffre d'affaires :
+- 2024-01 : 14398448.53 MAD (14816 commandes)
+- 2024-02 : 13893855.66 MAD (14208 commandes)
+- 2024-03 : 17934668.71 MAD (20527 commandes)
+- 2024-04 : 17109755.34 MAD (18791 commandes)
+- 2024-05 : 15479615.36 MAD (16637 commandes)
+- 2024-06 : 16780779.56 MAD (17111 commandes)
+- 2024-07 : 19376136.68 MAD (19928 commandes)
+- 2024-08 : 18632524.22 MAD (19272 commandes)
+- 2024-09 : 19627259.81 MAD (20375 commandes)
+- 2024-10 : 16370310.62 MAD (16874 commandes)
+- 2024-11 : 25473586.08 MAD (25035 commandes)
+- 2024-12 : 22357272.74 MAD (21422 commandes)
+
+3. Top 10 des villes par chiffre d'affaires :
+- Casablanca (Casablanca-Settat) : 46987721.36 MAD (48673 commandes)
+- Rabat (Rabat-Salé-Kénitra) : 24761011.6 MAD (26431 commandes)
+- Marrakech (Marrakech-Safi) : 21680512.97 MAD (22098 commandes)
+- Tanger (Tanger-Tétouan-Al Hoceïma) : 19443751.28 MAD (19931 commandes)
+- Fès (Fès-Meknès) : 17284367.2 MAD (17512 commandes)
+- Agadir (Souss-Massa) : 14911617.74 MAD (15470 commandes)
+- Salé (Rabat-Salé-Kénitra) : 12957264.07 MAD (13468 commandes)
+- Kénitra (Rabat-Salé-Kénitra) : 12923497.19 MAD (13319 commandes)
+- Meknès (Fès-Meknès) : 10442940.5 MAD (11032 commandes)
+- Tétouan (Tanger-Tétouan-Al Hoceïma) : 8684372.47 MAD (8811 commandes)
+
+4. Impact du délai de livraison (jours) sur la note moyenne :
+- 1.0 jour(s) : note 4.3/5 (26429 commandes)
+- 2.0 jour(s) : note 4.15/5 (49965 commandes)
+- 3.0 jour(s) : note 3.99/5 (51923 commandes)
+- 4.0 jour(s) : note 3.83/5 (40488 commandes)
+- 5.0 jour(s) : note 3.66/5 (26395 commandes)
+- 6.0 jour(s) : note 3.47/5 (14977 commandes)
+- 7.0 jour(s) : note 3.29/5 (7319 commandes)
+- 8.0 jour(s) : note 3.14/5 (3368 commandes)
+- 9.0 jour(s) : note 2.91/5 (1250 commandes)
+- 10.0 jour(s) : note 2.78/5 (464 commandes)
+- 11.0 jour(s) : note 2.59/5 (133 commandes)
+- 12.0 jour(s) : note 2.36/5 (55 commandes)
+
+5. Taux de retour et d'annulation par catégorie :
+- Informatique : retour 4.11%, annulation 6.0%
+- Électronique : retour 4.11%, annulation 6.02%
+- Beauté : retour 4.09%, annulation 6.1%
+- Maison : retour 4.05%, annulation 5.95%
+- Alimentation : retour 3.99%, annulation 5.89%
+- Sport : retour 3.89%, annulation 6.17%
+- Fournitures : retour 3.88%, annulation 5.62%
+- Mode : retour 3.84%, annulation 6.05%
+
+Mets en évidence les tendances principales, le lien entre délai de livraison et satisfaction, les catégories à surveiller et 2 recommandations concrètes.

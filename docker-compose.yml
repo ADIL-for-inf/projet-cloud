@@ -1,4 +1,4 @@
-# Plateforme d'analyse de données : MySQL + Spark (job à la demande) + Grafana
+# Plateforme d'analyse de donnÃ©es : MySQL + Spark (job Ã  la demande) + Grafana
 services:
   mysql:
     image: mysql:8.0
@@ -9,9 +9,9 @@ services:
       MYSQL_USER: ${MYSQL_USER}
       MYSQL_PASSWORD: ${MYSQL_PASSWORD}
     ports:
-      - "3307:3306"        # 3307 côté PC pour éviter un conflit avec un MySQL existant
+      - "3307:3306"        # 3307 cÃ´tÃ© PC pour Ã©viter un conflit avec un MySQL existant
     volumes:
-      - mysql_data:/var/lib/mysql   # les données survivent à l'arrêt des conteneurs
+      - mysql_data:/var/lib/mysql   # les donnÃ©es survivent Ã  l'arrÃªt des conteneurs
     networks: [backend]
     healthcheck:
       test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-p${MYSQL_ROOT_PASSWORD}"]
@@ -22,7 +22,7 @@ services:
   spark:
     image: apache/spark:3.5.3-python3
     container_name: projet-spark
-    profiles: ["job"]                 # ne démarre que sur demande (voir README)
+    profiles: ["job"]                 # ne dÃ©marre que sur demande (voir README)
     depends_on:
       mysql:
         condition: service_healthy
@@ -58,6 +58,25 @@ services:
     volumes:
       - grafana_data:/var/lib/grafana
       - ./grafana/provisioning:/etc/grafana/provisioning:ro
+    networks: [backend]
+
+  claude:
+    build: ./claude
+    container_name: projet-claude
+    profiles: ["claude"]
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_PORT: "3306"
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      DRY_RUN: ${DRY_RUN:-0}
+    volumes:
+      - ./rapport:/rapport
     networks: [backend]
 
 networks:
