@@ -1,0 +1,5 @@
+NAME              IMAGE                    COMMAND                  SERVICE    CREATED         STATUS                   PORTS
+projet-datanode   apache/hadoop:3.4.1      "/usr/local/bin/dumb…"   datanode   8 minutes ago   Up 8 minutes             
+projet-grafana    grafana/grafana:11.3.0   "/run.sh"                grafana    8 minutes ago   Up 8 minutes             0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+projet-mysql      mysql:8.0                "docker-entrypoint.s…"   mysql      8 minutes ago   Up 6 minutes (healthy)   0.0.0.0:3307->3306/tcp, [::]:3307->3306/tcp
+projet-namenode   apache/hadoop:3.4.1      "/usr/local/bin/dumb…"   namenode   8 minutes ago   Up 8 minutes (healthy)   0.0.0.0:9870->9870/tcp, [::]:9870->9870/tcp

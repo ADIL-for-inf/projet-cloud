@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/>
+    </marker>
+    <marker id="fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7f7f7f"/>
+    </marker>
+    <style>
+      .box{fill:#fff;stroke:#1f4e79;stroke-width:1.6;rx:8}
+      .opt{fill:#fff;stroke:#1f4e79;stroke-width:1.6;stroke-dasharray:6 4}
+      .vol{fill:#fdf3e1;stroke:#c08a2b;stroke-width:1.4}
+      .t{font-weight:600;fill:#1f2d3d}
+      .s{font-size:12px;fill:#555}
+      .f{stroke:#1f4e79;stroke-width:2;fill:none;marker-end:url(#fl)}
+      .g{stroke:#7f7f7f;stroke-width:1.4;fill:none;stroke-dasharray:4 3;marker-end:url(#fg)}
+      .lab{font-size:12px;fill:#1f4e79}
+    </style>
+  </defs>
+
+  <text x="500" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#1f4e79">Architecture de la plateforme (Docker Compose)</text>
+
+  <!-- PC hôte -->
+  <rect x="15" y="50" width="970" height="575" rx="12" fill="#f4f6f9" stroke="#9aa7b5"/>
+  <text x="30" y="72" class="t">PC hôte (Docker Desktop) — ou machine virtuelle dans le cloud</text>
+
+  <!-- dossiers montés -->
+  <rect x="35" y="95" width="170" height="120" rx="8" fill="#eef5e9" stroke="#5a8f3c"/>
+  <text x="120" y="118" text-anchor="middle" class="t">Dossiers du dépôt</text>
+  <text x="120" y="140" text-anchor="middle" class="s">./data (CSV 251 000 lignes)</text>
+  <text x="120" y="158" text-anchor="middle" class="s">./spark (script PySpark)</text>
+  <text x="120" y="176" text-anchor="middle" class="s">./grafana/provisioning</text>
+  <text x="120" y="194" text-anchor="middle" class="s">./rapport</text>
+
+  <rect x="35" y="245" width="170" height="70" rx="8" fill="#fbeaea" stroke="#b04545"/>
+  <text x="120" y="270" text-anchor="middle" class="t">.env (hors GitHub)</text>
+  <text x="120" y="290" text-anchor="middle" class="s">mots de passe, clé API</text>
+  <text x="120" y="306" text-anchor="middle" class="s">→ variables d'environnement</text>
+
+  <!-- navigateur -->
+  <rect x="35" y="470" width="170" height="70" rx="8" fill="#fff" stroke="#9aa7b5"/>
+  <text x="120" y="497" text-anchor="middle" class="t">Navigateur</text>
+  <text x="120" y="517" text-anchor="middle" class="s">localhost:3000 (Grafana)</text>
+  <text x="120" y="533" text-anchor="middle" class="s">localhost:9870 (HDFS)</text>
+
+  <!-- réseau backend -->
+  <rect x="235" y="90" width="735" height="430" rx="12" fill="#e8f0f8" stroke="#1f4e79" stroke-dasharray="8 5"/>
+  <text x="250" y="112" class="t" fill="#1f4e79">Réseau privé Docker « backend »</text>
+
+  <!-- HDFS -->
+  <rect x="260" y="145" width="200" height="150" rx="8" class="opt"/>
+  <text x="360" y="167" text-anchor="middle" class="t">HDFS (profil hdfs)</text>
+  <rect x="275" y="180" width="170" height="44" rx="6" class="box"/>
+  <text x="360" y="199" text-anchor="middle" class="t">namenode</text>
+  <text x="360" y="215" text-anchor="middle" class="s">métadonnées · port 9870</text>
+  <rect x="275" y="237" width="170" height="44" rx="6" class="box"/>
+  <text x="360" y="256" text-anchor="middle" class="t">datanode</text>
+  <text x="360" y="272" text-anchor="middle" class="s">blocs de données</text>
+
+  <!-- Spark -->
+  <rect x="520" y="150" width="190" height="90" rx="8" class="box"/>
+  <text x="615" y="175" text-anchor="middle" class="t">spark (profil job)</text>
+  <text x="615" y="195" text-anchor="middle" class="s">apache/spark 3.5.3</text>
+  <text x="615" y="211" text-anchor="middle" class="s">nettoyage + 4 analyses</text>
+  <text x="615" y="227" text-anchor="middle" class="s">conteneur éphémère</text>
+
+  <!-- MySQL -->
+  <rect x="520" y="320" width="190" height="90" rx="8" class="box"/>
+  <text x="615" y="345" text-anchor="middle" class="t">mysql</text>
+  <text x="615" y="365" text-anchor="middle" class="s">mysql:8.0 · base « ventes »</text>
+  <text x="615" y="381" text-anchor="middle" class="s">4 tables de résultats</text>
+  <text x="615" y="397" text-anchor="middle" class="s">port PC 3307 → 3306</text>
+
+  <!-- Grafana -->
+  <rect x="765" y="320" width="185" height="90" rx="8" class="box"/>
+  <text x="857" y="345" text-anchor="middle" class="t">grafana</text>
+  <text x="857" y="365" text-anchor="middle" class="s">grafana 11.3</text>
+  <text x="857" y="381" text-anchor="middle" class="s">tableau de bord</text>
+  <text x="857" y="397" text-anchor="middle" class="s">port 3000</text>
+
+  <!-- Claude -->
+  <rect x="765" y="150" width="185" height="90" rx="8" class="box"/>
+  <text x="857" y="175" text-anchor="middle" class="t">claude (profil claude)</text>
+  <text x="857" y="195" text-anchor="middle" class="s">python 3.11</text>
+  <text x="857" y="211" text-anchor="middle" class="s">resume_claude.py</text>
+  <text x="857" y="227" text-anchor="middle" class="s">résumé → ./rapport</text>
+
+  <!-- volumes -->
+  <rect x="260" y="440" width="200" height="60" rx="8" class="vol"/>
+  <text x="360" y="463" text-anchor="middle" class="t">volumes HDFS</text>
+  <text x="360" y="482" text-anchor="middle" class="s">hdfs_namenode · hdfs_datanode</text>
+  <rect x="520" y="440" width="190" height="60" rx="8" class="vol"/>
+  <text x="615" y="463" text-anchor="middle" class="t">volume mysql_data</text>
+  <text x="615" y="482" text-anchor="middle" class="s">/var/lib/mysql</text>
+  <rect x="765" y="440" width="185" height="60" rx="8" class="vol"/>
+  <text x="857" y="463" text-anchor="middle" class="t">volume grafana_data</text>
+  <text x="857" y="482" text-anchor="middle" class="s">/var/lib/grafana</text>
+
+  <!-- API externe -->
+  <rect x="765" y="555" width="185" height="55" rx="8" fill="#fff" stroke="#7f7f7f" stroke-dasharray="5 4"/>
+  <text x="857" y="578" text-anchor="middle" class="t">API Claude (SaaS)</text>
+  <text x="857" y="596" text-anchor="middle" class="s">optionnelle (DRY_RUN)</text>
+
+  <!-- flux principaux -->
+  <path class="f" d="M205,140 C240,140 240,205 275,202"/>
+  <text x="242" y="138" class="lab">hdfs dfs -put</text>
+  <path class="f" d="M205,190 C230,380 480,380 520,234"/>
+  <text x="372" y="312" class="lab">CSV local (/data)</text>
+  <path class="f" d="M445,202 L520,202"/>
+  <text x="470" y="195" class="lab">hdfs://</text>
+  <path class="f" d="M615,240 L615,320"/>
+  <text x="622" y="285" class="lab">JDBC (écriture)</text>
+  <path class="f" d="M765,365 L710,365"/>
+  <text x="716" y="357" class="lab">SQL</text>
+  <path class="f" d="M765,215 C740,260 730,300 700,320"/>
+  <text x="735" y="270" class="lab">SQL</text>
+  <path class="g" d="M857,240 C990,320 990,520 940,555"/>
+  <path class="g" d="M205,510 L737,510 L737,395 L765,395"/>
+  <text x="440" y="537" class="lab" fill="#555">HTTP</text>
+
+  <!-- volumes liens -->
+  <path class="g" d="M360,295 L360,440"/>
+  <path class="g" d="M615,410 L615,440"/>
+  <path class="g" d="M857,410 L857,440"/>
+  <path class="g" d="M205,280 L233,280"/>
+
+  <!-- légende -->
+  <rect x="250" y="565" width="14" height="14" fill="#fff" stroke="#1f4e79"/>
+  <text x="270" y="577" class="s">conteneur</text>
+  <rect x="345" y="565" width="14" height="14" class="vol"/>
+  <text x="365" y="577" class="s">volume nommé (persistance)</text>
+  <line x1="545" y1="572" x2="575" y2="572" stroke="#1f4e79" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="582" y="577" class="s">service optionnel (profil)</text>
+</svg>
