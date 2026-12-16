@@ -7,7 +7,8 @@ Projet de Cloud Computing, Master IGOV.
 
 | Dossier ou fichier | Rôle |
 |---|---|
-| `docker-compose.yml` | Décrit toute l'infrastructure (MySQL, Spark, Grafana) |
+| `docker-compose.yml` | Décrit toute l'infrastructure (MySQL, Spark, Grafana, Claude, HDFS en option) |
+| `hadoop/hadoop.env` | Configuration de HDFS (namenode, datanode, réplication) |
 | `.env.example` | Modèle des mots de passe à copier en `.env` |
 | `data/` | Jeu de données simulé (250 000 ventes) et son dictionnaire |
 | `spark/analyse_ventes.py` | Nettoyage et 4 analyses avec PySpark |
@@ -37,6 +38,30 @@ Projet de Cloud Computing, Master IGOV.
    puis relancer l'étape 3.
 5. Ouvrir Grafana sur http://localhost:3000 (utilisateur `admin`, mot de passe `GRAFANA_ADMIN_PASSWORD` du fichier `.env`). La source de données **MySQL-Ventes** est déjà configurée.
 6. Arrêter : `docker compose down` (les données MySQL sont conservées dans un volume).
+
+## Stockage HDFS (optionnel, profil `hdfs`)
+HDFS (Hadoop 3.4.1) stocke les fichiers CSV de façon distribuée : le **namenode** garde l'index des fichiers et des blocs, le **datanode** stocke les blocs. Il y a un seul datanode, donc une seule copie de chaque bloc (`dfs.replication=1`).
+
+1. Démarrer HDFS (interface web sur http://localhost:9870) :
+   ```
+   docker compose --profile hdfs up -d namenode datanode
+   ```
+2. Copier les CSV de `data/` dans le dossier HDFS `/ventes` (seulement les fichiers nouveaux ou modifiés) :
+   ```
+   docker compose --profile hdfs run --rm hdfs-init
+   ```
+3. Dans `.env`, remplacer la ligne `CSV_PATH` par :
+   ```
+   CSV_PATH=hdfs://namenode:8020/ventes/ventes_maroc_2024.csv
+   ```
+   puis lancer Spark comme d'habitude : `docker compose run --rm spark`. Le résultat est le même qu'en lecture locale (« lignes finales : 249960 »).
+
+Commandes utiles :
+```
+docker exec projet-namenode hdfs dfs -ls /ventes                 # lister les fichiers
+docker exec projet-namenode hdfs fsck /ventes -files -blocks     # état des blocs
+docker compose --profile hdfs ps                                 # état de tous les conteneurs
+```
 
 ## Tables produites par Spark (dans la base `ventes`)
 
@@ -71,6 +96,18 @@ SELECT delivery_days, note_moyenne FROM delai_vs_note ORDER BY delivery_days;
 - Réseau Docker dédié et volumes pour la persistance des données.
 - Données simulées : voir `data/dictionnaire_donnees.md`.
 
+## Rapport et présentation
+- `rapport/Rapport_projet_cloud.docx` : rapport complet, assemblé à partir des sections Markdown de `rapport/` (introduction, parties 1 à 4, conclusion).
+- `rapport/Presentation_projet_cloud.pptx` : présentation orale (13 diapositives, 15 minutes, orateur indiqué sur chaque diapositive).
+
+Après avoir modifié une section `.md`, regénérer le rapport (Node.js requis), puis l'ouvrir dans Word et appuyer sur F9 pour mettre à jour le sommaire :
+```
+cd rapport/outils
+npm install
+node construire_rapport.js
+```
+La section Visualisation est lue dans `rapport/visualisation.md` : tant que ce fichier n'existe pas, le rapport affiche un encadré « à fournir ».
+
 ## Répartition du travail
 
 | Membre | Partie |
@@ -81,7 +118,7 @@ SELECT delivery_days, note_moyenne FROM delai_vs_note ORDER BY delivery_days;
 | 4 | Grafana, intégration de l'API Claude, rapport |
 
 ## Prochaines étapes
-- [ ] Ajouter HDFS (Hadoop) comme source de stockage
+- [x] Ajouter HDFS (Hadoop) comme source de stockage (profil `hdfs`)
 - [ ] Construire les tableaux de bord Grafana
 - [ ] Écrire `claude/resume_claude.py` : envoyer les résultats à l'API Claude pour obtenir un résumé
 - [ ] Test de montée en charge (fichier à 2 millions de lignes)

@@ -1,17 +1,19 @@
-# Plateforme d'analyse de donnÃ©es : MySQL + Spark (job Ã  la demande) + Grafana
+# Plateforme d'analyse de données : MySQL + Spark (job à la demande) + Grafana
+# + HDFS (Hadoop) en option avec le profil "hdfs" (voir README, section HDFS)
 services:
   mysql:
     image: mysql:8.0
     container_name: projet-mysql
+    restart: unless-stopped         # redémarre seul en cas de panne (sauf arrêt volontaire)
     environment:
       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
       MYSQL_DATABASE: ${MYSQL_DATABASE}
       MYSQL_USER: ${MYSQL_USER}
       MYSQL_PASSWORD: ${MYSQL_PASSWORD}
     ports:
-      - "3307:3306"        # 3307 cÃ´tÃ© PC pour Ã©viter un conflit avec un MySQL existant
+      - "3307:3306"        # 3307 côté PC pour éviter un conflit avec un MySQL existant
     volumes:
-      - mysql_data:/var/lib/mysql   # les donnÃ©es survivent Ã  l'arrÃªt des conteneurs
+      - mysql_data:/var/lib/mysql   # les données survivent à l'arrêt des conteneurs
     networks: [backend]
     healthcheck:
       test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-p${MYSQL_ROOT_PASSWORD}"]
@@ -22,7 +24,7 @@ services:
   spark:
     image: apache/spark:3.5.3-python3
     container_name: projet-spark
-    profiles: ["job"]                 # ne dÃ©marre que sur demande (voir README)
+    profiles: ["job"]                 # ne démarre que sur demande (voir README)
     depends_on:
       mysql:
         condition: service_healthy
@@ -30,6 +32,7 @@ services:
       MYSQL_DATABASE: ${MYSQL_DATABASE}
       MYSQL_USER: ${MYSQL_USER}
       MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      # fichier local (/data/...) ou fichier HDFS (hdfs://namenode:8020/ventes/...)
       CSV_PATH: ${CSV_PATH:-/data/ventes_echantillon_1000.csv}
     volumes:
       - ./data:/data:ro
@@ -45,6 +48,7 @@ services:
   grafana:
     image: grafana/grafana:11.3.0
     container_name: projet-grafana
+    restart: unless-stopped
     depends_on:
       mysql:
         condition: service_healthy
@@ -79,9 +83,76 @@ services:
       - ./rapport:/rapport
     networks: [backend]
 
+  # ---------- HDFS (Hadoop 3.4.1) : stockage distribué du fichier brut, profil "hdfs" (voir README)
+  namenode:                           # maître : garde l'arborescence des fichiers et l'emplacement des blocs
+    image: apache/hadoop:3.4.1
+    container_name: projet-namenode
+    restart: unless-stopped
+    hostname: namenode
+    profiles: ["hdfs"]
+    command: ["hdfs", "namenode"]
+    env_file: ./hadoop/hadoop.env
+    environment:
+      ENSURE_NAMENODE_DIR: /data/dfs/name   # formate HDFS au premier démarrage seulement
+    ports:
+      - "9870:9870"                          # interface web HDFS : http://localhost:9870
+    volumes:
+      - hdfs_namenode:/data
+    networks: [backend]
+    healthcheck:                             # prêt quand le datanode est inscrit et le mode lecture seule levé
+      test: ["CMD-SHELL", "hdfs dfsadmin -safemode get | grep -q OFF && hdfs dfsadmin -report | grep -q 'Live datanodes (1)'"]
+      interval: 10s
+      timeout: 20s
+      retries: 12
+      start_period: 20s
+
+  datanode:                           # stocke les blocs de données
+    image: apache/hadoop:3.4.1
+    container_name: projet-datanode
+    restart: unless-stopped
+    hostname: datanode
+    profiles: ["hdfs"]
+    command: ["hdfs", "datanode"]
+    env_file: ./hadoop/hadoop.env
+    depends_on: [namenode]
+    volumes:
+      - hdfs_datanode:/data
+    networks: [backend]
+
+  hdfs-init:                          # tâche ponctuelle : copie les CSV de ./data dans HDFS (/ventes)
+    image: apache/hadoop:3.4.1
+    container_name: projet-hdfs-init
+    profiles: ["hdfs"]
+    depends_on:
+      datanode:
+        condition: service_started
+      namenode:
+        condition: service_healthy
+    env_file: ./hadoop/hadoop.env
+    volumes:
+      - ./data:/donnees:ro
+    networks: [backend]
+    # l'entrypoint de l'image génère la configuration Hadoop, puis lance cette commande
+    command:
+      - bash
+      - -c
+      - |
+        set -e
+        hdfs dfs -mkdir -p /ventes
+        for f in /donnees/*.csv; do
+          n=$$(basename "$$f")
+          # ne recopie le fichier que s'il manque ou si sa taille a changé
+          if [ "$$(hdfs dfs -stat %b /ventes/$$n 2>/dev/null)" != "$$(stat -c %s "$$f")" ]; then
+            hdfs dfs -put -f "$$f" /ventes/
+          fi
+        done
+        hdfs dfs -ls /ventes
+
 networks:
-  backend:
+  backend:                            # réseau privé : les conteneurs se joignent par leur nom
 
 volumes:
   mysql_data:
   grafana_data:
+  hdfs_namenode:
+  hdfs_datanode:

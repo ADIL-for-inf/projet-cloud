@@ -1,0 +1,7 @@
+{
+  "name": "rapport-projet-cloud",
+  "private": true,
+  "description": "Assemble les sections Markdown du rapport en un document Word",
+  "scripts": { "rapport": "node construire_rapport.js" },
+  "dependencies": { "docx": "^9.17.0", "marked": "^18.4.2" }
+}
